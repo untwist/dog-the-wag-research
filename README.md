@@ -58,4 +58,10 @@ An AI system, Claude, helped design the first study, wrote the programs, collect
 
 TV counts come from the [Television News Explorer](https://tvnewsexplorer.gdeltproject.org/), run by the [GDELT Project](https://www.gdeltproject.org/) using the [Internet Archive's TV News Archive](https://archive.org/details/tv). If you use the counts, credit and link to both.
 
-We haven't chosen a license for our own code and writing yet. Until we do, you're welcome to read, run and criticize it. Please open an issue before reusing it elsewhere.
+You're free to reuse our work, even commercially, if you follow these terms:
+
+| What | License | What you need to do |
+|---|---|---|
+| Our code, in `tools/` and `tests/` | [MIT](LICENSE-MIT) | Keep the copyright and license notice |
+| Our writing, result pages and the figures we calculated | [CC BY 4.0](LICENSE-CC-BY-4.0) | Credit Dog the Wag Research, link to this repository and the license, and say if you changed anything |
+| TV counts and recorded hours | [GDELT's terms](https://gdeltproject.org/about.html). They aren't ours to license | Credit and link to GDELT and the Internet Archive, as above |
