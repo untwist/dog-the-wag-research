@@ -1,0 +1,2513 @@
+{
+  "command": "python3 -B tools/tv_comparison.py --study studies/epstein-epic-fury/data/study.json --release --output-dir build",
+  "html_sha256": "2682d6e3ec887f5941be39c4b1660f283f578f4e571b776746c66f17a1bef192",
+  "input_sha256": {
+    "studies/epstein-epic-fury/data/study.json": "1dd186e29149af7bec5dbd2216ef033c50b348c5ef221b8c424bbae5199fb8ef",
+    "studies/epstein-epic-fury/data/tv_airtime.csv": "ad2932f892a64c6e67018f507dd5275888290bfcec994505ebe671783ab130be",
+    "studies/epstein-epic-fury/data/tv_excerpts_checked.csv": "16c68c2848c7051ddd061f467f677f95a9ba0c782af904a5a7545c015fb4e86b",
+    "studies/epstein-epic-fury/data/tv_run_1.csv": "4c8be0de3d447f7565d91ebd20f5500f33d0ac90a55d746702377a180ec2c0bd",
+    "studies/epstein-epic-fury/data/tv_run_2.csv": "4c8be0de3d447f7565d91ebd20f5500f33d0ac90a55d746702377a180ec2c0bd"
+  },
+  "purpose": "public release",
+  "result": {
+    "channels": {
+      "CNN": {
+        "after": {
+          "airtime_sec": 1161099,
+          "mentions": 554,
+          "per_hour": 1.717682988272318
+        },
+        "before": {
+          "airtime_sec": 1032947,
+          "mentions": 5838,
+          "per_hour": 20.346445655004565
+        },
+        "checks": {
+          "first_day": {
+            "after": {
+              "airtime_sec": 1121299,
+              "mentions": 554,
+              "per_hour": 1.7786513677440183
+            },
+            "before": {
+              "airtime_sec": 1001521,
+              "mentions": 5734,
+              "per_hour": 20.611050592049494
+            },
+            "outcome": "less",
+            "percent_change": -91.37039929235769
+          },
+          "first_week": {
+            "after": {
+              "airtime_sec": 871580,
+              "mentions": 477,
+              "per_hour": 1.9702150118176185
+            },
+            "before": {
+              "airtime_sec": 782197,
+              "mentions": 4692,
+              "per_hour": 21.59455993822528
+            },
+            "outcome": "less",
+            "percent_change": -90.87633636687325
+          },
+          "peak_day": {
+            "after": {
+              "airtime_sec": 1119284,
+              "mentions": 446,
+              "per_hour": 1.434488476561802
+            },
+            "before": {
+              "airtime_sec": 991180,
+              "mentions": 5190,
+              "per_hour": 18.85025928691055
+            },
+            "left_out": [
+              "2026-02-26",
+              "2026-03-11"
+            ],
+            "outcome": "less",
+            "percent_change": -92.39008623314854
+          }
+        },
+        "checks_that_differ": [],
+        "context_daily": [
+          {
+            "airtime_sec": 31426,
+            "day": "2026-01-31",
+            "mentions": 69,
+            "per_hour": 7.904283077706358
+          },
+          {
+            "airtime_sec": 34178,
+            "day": "2026-02-01",
+            "mentions": 93,
+            "per_hour": 9.795775059980103
+          },
+          {
+            "airtime_sec": 38281,
+            "day": "2026-02-02",
+            "mentions": 86,
+            "per_hour": 8.087563020819728
+          },
+          {
+            "airtime_sec": 38145,
+            "day": "2026-02-03",
+            "mentions": 53,
+            "per_hour": 5.001966181675186
+          },
+          {
+            "airtime_sec": 38732,
+            "day": "2026-02-04",
+            "mentions": 40,
+            "per_hour": 3.7178560363523703
+          },
+          {
+            "airtime_sec": 34315,
+            "day": "2026-02-05",
+            "mentions": 31,
+            "per_hour": 3.2522220603234735
+          },
+          {
+            "airtime_sec": 35673,
+            "day": "2026-02-06",
+            "mentions": 75,
+            "per_hour": 7.568749474392398
+          },
+          {
+            "airtime_sec": 30032,
+            "day": "2026-02-07",
+            "mentions": 92,
+            "per_hour": 11.028236547682472
+          },
+          {
+            "airtime_sec": 28197,
+            "day": "2026-02-08",
+            "mentions": 72,
+            "per_hour": 9.19246728375359
+          },
+          {
+            "airtime_sec": 34375,
+            "day": "2026-02-09",
+            "mentions": 3,
+            "per_hour": 0.3141818181818182
+          },
+          {
+            "airtime_sec": 38729,
+            "day": "2026-02-10",
+            "mentions": 3,
+            "per_hour": 0.27886080198301016
+          },
+          {
+            "airtime_sec": 38972,
+            "day": "2026-02-11",
+            "mentions": 47,
+            "per_hour": 4.34157856922919
+          },
+          {
+            "airtime_sec": 40767,
+            "day": "2026-02-12",
+            "mentions": 40,
+            "per_hour": 3.5322687467804843
+          },
+          {
+            "airtime_sec": 38946,
+            "day": "2026-02-13",
+            "mentions": 19,
+            "per_hour": 1.7562779232783854
+          },
+          {
+            "airtime_sec": 31444,
+            "day": "2026-02-14",
+            "mentions": 42,
+            "per_hour": 4.808548530721282
+          },
+          {
+            "airtime_sec": 36483,
+            "day": "2026-02-15",
+            "mentions": 69,
+            "per_hour": 6.808650604391087
+          },
+          {
+            "airtime_sec": 38421,
+            "day": "2026-02-16",
+            "mentions": 61,
+            "per_hour": 5.715624267978449
+          },
+          {
+            "airtime_sec": 38789,
+            "day": "2026-02-17",
+            "mentions": 74,
+            "per_hour": 6.8679264740003605
+          },
+          {
+            "airtime_sec": 39339,
+            "day": "2026-02-18",
+            "mentions": 131,
+            "per_hour": 11.98810340883093
+          },
+          {
+            "airtime_sec": 38267,
+            "day": "2026-02-19",
+            "mentions": 220,
+            "per_hour": 20.696683826795933
+          },
+          {
+            "airtime_sec": 39305,
+            "day": "2026-02-20",
+            "mentions": 146,
+            "per_hour": 13.372344485434423
+          },
+          {
+            "airtime_sec": 30851,
+            "day": "2026-02-21",
+            "mentions": 143,
+            "per_hour": 16.68665521376941
+          },
+          {
+            "airtime_sec": 38089,
+            "day": "2026-02-22",
+            "mentions": 133,
+            "per_hour": 12.57055842894274
+          },
+          {
+            "airtime_sec": 38313,
+            "day": "2026-02-23",
+            "mentions": 129,
+            "per_hour": 12.121212121212121
+          },
+          {
+            "airtime_sec": 37414,
+            "day": "2026-02-24",
+            "mentions": 103,
+            "per_hour": 9.910728604265783
+          },
+          {
+            "airtime_sec": 40512,
+            "day": "2026-02-25",
+            "mentions": 144,
+            "per_hour": 12.796208530805687
+          },
+          {
+            "airtime_sec": 41767,
+            "day": "2026-02-26",
+            "mentions": 196,
+            "per_hour": 16.893719922426797
+          },
+          {
+            "airtime_sec": 43185,
+            "day": "2026-02-27",
+            "mentions": 249,
+            "per_hour": 20.75720736366794
+          },
+          {
+            "airtime_sec": 39800,
+            "day": "2026-02-28",
+            "mentions": 1393,
+            "per_hour": 126.0
+          },
+          {
+            "airtime_sec": 40463,
+            "day": "2026-03-01",
+            "mentions": 1283,
+            "per_hour": 114.14872846798309
+          },
+          {
+            "airtime_sec": 41672,
+            "day": "2026-03-02",
+            "mentions": 1163,
+            "per_hour": 100.47033979650605
+          },
+          {
+            "airtime_sec": 42953,
+            "day": "2026-03-03",
+            "mentions": 865,
+            "per_hour": 72.49784648336554
+          },
+          {
+            "airtime_sec": 42285,
+            "day": "2026-03-04",
+            "mentions": 866,
+            "per_hour": 73.7282724370344
+          },
+          {
+            "airtime_sec": 42342,
+            "day": "2026-03-05",
+            "mentions": 810,
+            "per_hour": 68.86779084596854
+          },
+          {
+            "airtime_sec": 40004,
+            "day": "2026-03-06",
+            "mentions": 844,
+            "per_hour": 75.95240475952404
+          },
+          {
+            "airtime_sec": 41055,
+            "day": "2026-03-07",
+            "mentions": 1105,
+            "per_hour": 96.8944099378882
+          },
+          {
+            "airtime_sec": 38915,
+            "day": "2026-03-08",
+            "mentions": 1116,
+            "per_hour": 103.24039573429269
+          },
+          {
+            "airtime_sec": 41669,
+            "day": "2026-03-09",
+            "mentions": 941,
+            "per_hour": 81.29784732055005
+          },
+          {
+            "airtime_sec": 42248,
+            "day": "2026-03-10",
+            "mentions": 883,
+            "per_hour": 75.24143154705548
+          },
+          {
+            "airtime_sec": 41815,
+            "day": "2026-03-11",
+            "mentions": 927,
+            "per_hour": 79.80868109530073
+          },
+          {
+            "airtime_sec": 40212,
+            "day": "2026-03-12",
+            "mentions": 686,
+            "per_hour": 61.41450313339302
+          },
+          {
+            "airtime_sec": 42101,
+            "day": "2026-03-13",
+            "mentions": 658,
+            "per_hour": 56.26469680055106
+          },
+          {
+            "airtime_sec": 40167,
+            "day": "2026-03-14",
+            "mentions": 794,
+            "per_hour": 71.16289491373516
+          },
+          {
+            "airtime_sec": 41279,
+            "day": "2026-03-15",
+            "mentions": 688,
+            "per_hour": 60.00145352358342
+          },
+          {
+            "airtime_sec": 41048,
+            "day": "2026-03-16",
+            "mentions": 569,
+            "per_hour": 49.902553108555836
+          },
+          {
+            "airtime_sec": 43503,
+            "day": "2026-03-17",
+            "mentions": 842,
+            "per_hour": 69.67795324460383
+          },
+          {
+            "airtime_sec": 42503,
+            "day": "2026-03-18",
+            "mentions": 773,
+            "per_hour": 65.47302543349882
+          },
+          {
+            "airtime_sec": 42218,
+            "day": "2026-03-19",
+            "mentions": 779,
+            "per_hour": 66.42664266426642
+          },
+          {
+            "airtime_sec": 42118,
+            "day": "2026-03-20",
+            "mentions": 588,
+            "per_hour": 50.258796713994016
+          },
+          {
+            "airtime_sec": 40556,
+            "day": "2026-03-21",
+            "mentions": 496,
+            "per_hour": 44.02801065193806
+          },
+          {
+            "airtime_sec": 38261,
+            "day": "2026-03-22",
+            "mentions": 560,
+            "per_hour": 52.69072946342229
+          },
+          {
+            "airtime_sec": 41747,
+            "day": "2026-03-23",
+            "mentions": 499,
+            "per_hour": 43.03063693199511
+          },
+          {
+            "airtime_sec": 42270,
+            "day": "2026-03-24",
+            "mentions": 464,
+            "per_hour": 39.517388218594746
+          },
+          {
+            "airtime_sec": 42797,
+            "day": "2026-03-25",
+            "mentions": 634,
+            "per_hour": 53.330840946795334
+          },
+          {
+            "airtime_sec": 42804,
+            "day": "2026-03-26",
+            "mentions": 582,
+            "per_hour": 48.94869638351556
+          },
+          {
+            "airtime_sec": 42294,
+            "day": "2026-03-27",
+            "mentions": 422,
+            "per_hour": 35.91998865087246
+          }
+        ],
+        "daily": [
+          {
+            "airtime_sec": 31426,
+            "day": "2026-01-31",
+            "mentions": 104,
+            "per_hour": 11.913702030166105
+          },
+          {
+            "airtime_sec": 34178,
+            "day": "2026-02-01",
+            "mentions": 115,
+            "per_hour": 12.113055181695827
+          },
+          {
+            "airtime_sec": 38281,
+            "day": "2026-02-02",
+            "mentions": 254,
+            "per_hour": 23.88652334056059
+          },
+          {
+            "airtime_sec": 38145,
+            "day": "2026-02-03",
+            "mentions": 227,
+            "per_hour": 21.423515532835236
+          },
+          {
+            "airtime_sec": 38732,
+            "day": "2026-02-04",
+            "mentions": 174,
+            "per_hour": 16.17267375813281
+          },
+          {
+            "airtime_sec": 34315,
+            "day": "2026-02-05",
+            "mentions": 176,
+            "per_hour": 18.464228471513916
+          },
+          {
+            "airtime_sec": 35673,
+            "day": "2026-02-06",
+            "mentions": 96,
+            "per_hour": 9.687999327222268
+          },
+          {
+            "airtime_sec": 30032,
+            "day": "2026-02-07",
+            "mentions": 93,
+            "per_hour": 11.148108684070325
+          },
+          {
+            "airtime_sec": 28197,
+            "day": "2026-02-08",
+            "mentions": 72,
+            "per_hour": 9.19246728375359
+          },
+          {
+            "airtime_sec": 34375,
+            "day": "2026-02-09",
+            "mentions": 307,
+            "per_hour": 32.151272727272726
+          },
+          {
+            "airtime_sec": 38729,
+            "day": "2026-02-10",
+            "mentions": 238,
+            "per_hour": 22.122956957318806
+          },
+          {
+            "airtime_sec": 38972,
+            "day": "2026-02-11",
+            "mentions": 263,
+            "per_hour": 24.294365185261213
+          },
+          {
+            "airtime_sec": 40767,
+            "day": "2026-02-12",
+            "mentions": 119,
+            "per_hour": 10.50849952167194
+          },
+          {
+            "airtime_sec": 38946,
+            "day": "2026-02-13",
+            "mentions": 84,
+            "per_hour": 7.764597134493915
+          },
+          {
+            "airtime_sec": 31444,
+            "day": "2026-02-14",
+            "mentions": 112,
+            "per_hour": 12.82279608192342
+          },
+          {
+            "airtime_sec": 36483,
+            "day": "2026-02-15",
+            "mentions": 181,
+            "per_hour": 17.860373324562126
+          },
+          {
+            "airtime_sec": 38421,
+            "day": "2026-02-16",
+            "mentions": 166,
+            "per_hour": 15.553993909580699
+          },
+          {
+            "airtime_sec": 38789,
+            "day": "2026-02-17",
+            "mentions": 127,
+            "per_hour": 11.786846786460078
+          },
+          {
+            "airtime_sec": 39339,
+            "day": "2026-02-18",
+            "mentions": 266,
+            "per_hour": 24.342255776710136
+          },
+          {
+            "airtime_sec": 38267,
+            "day": "2026-02-19",
+            "mentions": 524,
+            "per_hour": 49.29573784200486
+          },
+          {
+            "airtime_sec": 39305,
+            "day": "2026-02-20",
+            "mentions": 209,
+            "per_hour": 19.142602722299962
+          },
+          {
+            "airtime_sec": 30851,
+            "day": "2026-02-21",
+            "mentions": 107,
+            "per_hour": 12.48581893617711
+          },
+          {
+            "airtime_sec": 38089,
+            "day": "2026-02-22",
+            "mentions": 13,
+            "per_hour": 1.2287011998214707
+          },
+          {
+            "airtime_sec": 38313,
+            "day": "2026-02-23",
+            "mentions": 153,
+            "per_hour": 14.376321353065538
+          },
+          {
+            "airtime_sec": 37414,
+            "day": "2026-02-24",
+            "mentions": 108,
+            "per_hour": 10.391831934569947
+          },
+          {
+            "airtime_sec": 40512,
+            "day": "2026-02-25",
+            "mentions": 266,
+            "per_hour": 23.637440758293838
+          },
+          {
+            "airtime_sec": 41767,
+            "day": "2026-02-26",
+            "mentions": 648,
+            "per_hour": 55.852706682309
+          },
+          {
+            "airtime_sec": 43185,
+            "day": "2026-02-27",
+            "mentions": 636,
+            "per_hour": 53.01840916985064
+          },
+          {
+            "airtime_sec": 39800,
+            "day": "2026-02-28",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 40463,
+            "day": "2026-03-01",
+            "mentions": 1,
+            "per_hour": 0.08897017027902034
+          },
+          {
+            "airtime_sec": 41672,
+            "day": "2026-03-02",
+            "mentions": 8,
+            "per_hour": 0.6911115377231715
+          },
+          {
+            "airtime_sec": 42953,
+            "day": "2026-03-03",
+            "mentions": 24,
+            "per_hour": 2.011500942891067
+          },
+          {
+            "airtime_sec": 42285,
+            "day": "2026-03-04",
+            "mentions": 14,
+            "per_hour": 1.191912025540972
+          },
+          {
+            "airtime_sec": 42342,
+            "day": "2026-03-05",
+            "mentions": 16,
+            "per_hour": 1.3603514241178971
+          },
+          {
+            "airtime_sec": 40004,
+            "day": "2026-03-06",
+            "mentions": 14,
+            "per_hour": 1.2598740125987402
+          },
+          {
+            "airtime_sec": 41055,
+            "day": "2026-03-07",
+            "mentions": 4,
+            "per_hour": 0.35074899525027403
+          },
+          {
+            "airtime_sec": 38915,
+            "day": "2026-03-08",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 41669,
+            "day": "2026-03-09",
+            "mentions": 11,
+            "per_hour": 0.9503467805802875
+          },
+          {
+            "airtime_sec": 42248,
+            "day": "2026-03-10",
+            "mentions": 3,
+            "per_hour": 0.2556334027646279
+          },
+          {
+            "airtime_sec": 41815,
+            "day": "2026-03-11",
+            "mentions": 108,
+            "per_hour": 9.29809876838455
+          },
+          {
+            "airtime_sec": 40212,
+            "day": "2026-03-12",
+            "mentions": 13,
+            "per_hour": 1.1638316920322291
+          },
+          {
+            "airtime_sec": 42101,
+            "day": "2026-03-13",
+            "mentions": 96,
+            "per_hour": 8.208831144153345
+          },
+          {
+            "airtime_sec": 40167,
+            "day": "2026-03-14",
+            "mentions": 63,
+            "per_hour": 5.646426170737172
+          },
+          {
+            "airtime_sec": 41279,
+            "day": "2026-03-15",
+            "mentions": 1,
+            "per_hour": 0.08721141500520846
+          },
+          {
+            "airtime_sec": 41048,
+            "day": "2026-03-16",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 43503,
+            "day": "2026-03-17",
+            "mentions": 36,
+            "per_hour": 2.979104889317978
+          },
+          {
+            "airtime_sec": 42503,
+            "day": "2026-03-18",
+            "mentions": 42,
+            "per_hour": 3.5573959485212807
+          },
+          {
+            "airtime_sec": 42218,
+            "day": "2026-03-19",
+            "mentions": 64,
+            "per_hour": 5.457387844047562
+          },
+          {
+            "airtime_sec": 42118,
+            "day": "2026-03-20",
+            "mentions": 9,
+            "per_hour": 0.7692672966427656
+          },
+          {
+            "airtime_sec": 40556,
+            "day": "2026-03-21",
+            "mentions": 8,
+            "per_hour": 0.7101292040635171
+          },
+          {
+            "airtime_sec": 38261,
+            "day": "2026-03-22",
+            "mentions": 2,
+            "per_hour": 0.18818117665507958
+          },
+          {
+            "airtime_sec": 41747,
+            "day": "2026-03-23",
+            "mentions": 2,
+            "per_hour": 0.17246748269336717
+          },
+          {
+            "airtime_sec": 42270,
+            "day": "2026-03-24",
+            "mentions": 1,
+            "per_hour": 0.085166784953868
+          },
+          {
+            "airtime_sec": 42797,
+            "day": "2026-03-25",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 42804,
+            "day": "2026-03-26",
+            "mentions": 7,
+            "per_hour": 0.5887300252312868
+          },
+          {
+            "airtime_sec": 42294,
+            "day": "2026-03-27",
+            "mentions": 7,
+            "per_hour": 0.5958291956305859
+          }
+        ],
+        "outcome": "less",
+        "percent_change": -91.55782283845815,
+        "trend_before": {
+          "after_against_first_half": -89.71001202661556,
+          "already_falling": false,
+          "first_half": {
+            "airtime_sec": 500768,
+            "mentions": 2322,
+            "per_hour": 16.69275992076171
+          },
+          "percent_change": 42.483799225662224,
+          "rising": true,
+          "second_half": {
+            "airtime_sec": 532179,
+            "mentions": 3516,
+            "per_hour": 23.784478530719927
+          }
+        },
+        "weeks": [
+          {
+            "airtime_sec": 250750,
+            "mentions": 1146,
+            "per_hour": 16.453040877367897,
+            "start": "2026-01-31"
+          },
+          {
+            "airtime_sec": 250018,
+            "mentions": 1176,
+            "per_hour": 16.93318081098161,
+            "start": "2026-02-07"
+          },
+          {
+            "airtime_sec": 262048,
+            "mentions": 1585,
+            "per_hour": 21.77463670777873,
+            "start": "2026-02-14"
+          },
+          {
+            "airtime_sec": 270131,
+            "mentions": 1931,
+            "per_hour": 25.73418082337829,
+            "start": "2026-02-21"
+          },
+          {
+            "airtime_sec": 289519,
+            "mentions": 77,
+            "per_hour": 0.9574501155364588,
+            "start": "2026-02-28"
+          },
+          {
+            "airtime_sec": 288015,
+            "mentions": 235,
+            "per_hour": 2.9373470131763972,
+            "start": "2026-03-07"
+          },
+          {
+            "airtime_sec": 292836,
+            "mentions": 215,
+            "per_hour": 2.6431176494693274,
+            "start": "2026-03-14"
+          },
+          {
+            "airtime_sec": 290729,
+            "mentions": 27,
+            "per_hour": 0.33433197238665563,
+            "start": "2026-03-21"
+          }
+        ],
+        "without_news_days": {
+          "after": {
+            "airtime_sec": 1161099,
+            "mentions": 554,
+            "per_hour": 1.717682988272318
+          },
+          "before": {
+            "airtime_sec": 829911,
+            "mentions": 3555,
+            "per_hour": 15.420930678108858
+          },
+          "outcome": "less",
+          "percent_change": -88.86135328582539
+        }
+      },
+      "FOXNEWS": {
+        "after": {
+          "airtime_sec": 823228,
+          "mentions": 312,
+          "per_hour": 1.3643850792247105
+        },
+        "before": {
+          "airtime_sec": 721382,
+          "mentions": 1303,
+          "per_hour": 6.502518776459629
+        },
+        "checks": {
+          "first_day": {
+            "after": {
+              "airtime_sec": 789407,
+              "mentions": 310,
+              "per_hour": 1.4137194121663477
+            },
+            "before": {
+              "airtime_sec": 699235,
+              "mentions": 1295,
+              "per_hour": 6.667286391556487
+            },
+            "outcome": "less",
+            "percent_change": -78.79617989776628
+          },
+          "first_week": {
+            "after": {
+              "airtime_sec": 606603,
+              "mentions": 174,
+              "per_hour": 1.0326358425527074
+            },
+            "before": {
+              "airtime_sec": 541685,
+              "mentions": 1171,
+              "per_hour": 7.782382750122304
+            },
+            "outcome": "less",
+            "percent_change": -86.73110953664572
+          },
+          "peak_day": {
+            "after": {
+              "airtime_sec": 793309,
+              "mentions": 198,
+              "per_hour": 0.8985149544502835
+            },
+            "before": {
+              "airtime_sec": 694274,
+              "mentions": 1008,
+              "per_hour": 5.22675485471154
+            },
+            "left_out": [
+              "2026-02-26",
+              "2026-03-03"
+            ],
+            "outcome": "less",
+            "percent_change": -82.80931515966667
+          }
+        },
+        "checks_that_differ": [],
+        "context_daily": [
+          {
+            "airtime_sec": 22147,
+            "day": "2026-01-31",
+            "mentions": 108,
+            "per_hour": 17.555425114010927
+          },
+          {
+            "airtime_sec": 22992,
+            "day": "2026-02-01",
+            "mentions": 124,
+            "per_hour": 19.41544885177453
+          },
+          {
+            "airtime_sec": 26301,
+            "day": "2026-02-02",
+            "mentions": 106,
+            "per_hour": 14.508954032166077
+          },
+          {
+            "airtime_sec": 26541,
+            "day": "2026-02-03",
+            "mentions": 36,
+            "per_hour": 4.883011190233978
+          },
+          {
+            "airtime_sec": 26462,
+            "day": "2026-02-04",
+            "mentions": 43,
+            "per_hour": 5.849897966895926
+          },
+          {
+            "airtime_sec": 27526,
+            "day": "2026-02-05",
+            "mentions": 55,
+            "per_hour": 7.193199157160503
+          },
+          {
+            "airtime_sec": 27728,
+            "day": "2026-02-06",
+            "mentions": 79,
+            "per_hour": 10.256780150028852
+          },
+          {
+            "airtime_sec": 26328,
+            "day": "2026-02-07",
+            "mentions": 55,
+            "per_hour": 7.520510483135825
+          },
+          {
+            "airtime_sec": 26851,
+            "day": "2026-02-08",
+            "mentions": 84,
+            "per_hour": 11.262150385460505
+          },
+          {
+            "airtime_sec": 25940,
+            "day": "2026-02-09",
+            "mentions": 28,
+            "per_hour": 3.8858905165767155
+          },
+          {
+            "airtime_sec": 30400,
+            "day": "2026-02-10",
+            "mentions": 21,
+            "per_hour": 2.486842105263158
+          },
+          {
+            "airtime_sec": 27444,
+            "day": "2026-02-11",
+            "mentions": 64,
+            "per_hour": 8.39527765631832
+          },
+          {
+            "airtime_sec": 25716,
+            "day": "2026-02-12",
+            "mentions": 21,
+            "per_hour": 2.9398040130657956
+          },
+          {
+            "airtime_sec": 26601,
+            "day": "2026-02-13",
+            "mentions": 57,
+            "per_hour": 7.713995714446825
+          },
+          {
+            "airtime_sec": 22477,
+            "day": "2026-02-14",
+            "mentions": 50,
+            "per_hour": 8.008186145837968
+          },
+          {
+            "airtime_sec": 22961,
+            "day": "2026-02-15",
+            "mentions": 155,
+            "per_hour": 24.302077435651757
+          },
+          {
+            "airtime_sec": 24552,
+            "day": "2026-02-16",
+            "mentions": 101,
+            "per_hour": 14.809384164222873
+          },
+          {
+            "airtime_sec": 25385,
+            "day": "2026-02-17",
+            "mentions": 134,
+            "per_hour": 19.003348434114635
+          },
+          {
+            "airtime_sec": 26838,
+            "day": "2026-02-18",
+            "mentions": 128,
+            "per_hour": 17.16968477531858
+          },
+          {
+            "airtime_sec": 25586,
+            "day": "2026-02-19",
+            "mentions": 220,
+            "per_hour": 30.954428202923474
+          },
+          {
+            "airtime_sec": 24625,
+            "day": "2026-02-20",
+            "mentions": 185,
+            "per_hour": 27.04568527918782
+          },
+          {
+            "airtime_sec": 21887,
+            "day": "2026-02-21",
+            "mentions": 127,
+            "per_hour": 20.88911225841824
+          },
+          {
+            "airtime_sec": 27517,
+            "day": "2026-02-22",
+            "mentions": 66,
+            "per_hour": 8.634662208816367
+          },
+          {
+            "airtime_sec": 21840,
+            "day": "2026-02-23",
+            "mentions": 57,
+            "per_hour": 9.395604395604396
+          },
+          {
+            "airtime_sec": 25826,
+            "day": "2026-02-24",
+            "mentions": 70,
+            "per_hour": 9.757608611476806
+          },
+          {
+            "airtime_sec": 25158,
+            "day": "2026-02-25",
+            "mentions": 79,
+            "per_hour": 11.304555211066063
+          },
+          {
+            "airtime_sec": 27108,
+            "day": "2026-02-26",
+            "mentions": 97,
+            "per_hour": 12.881806108897742
+          },
+          {
+            "airtime_sec": 30645,
+            "day": "2026-02-27",
+            "mentions": 277,
+            "per_hour": 32.540381791483114
+          },
+          {
+            "airtime_sec": 33821,
+            "day": "2026-02-28",
+            "mentions": 1254,
+            "per_hour": 133.47919931403567
+          },
+          {
+            "airtime_sec": 31381,
+            "day": "2026-03-01",
+            "mentions": 1096,
+            "per_hour": 125.73213090723686
+          },
+          {
+            "airtime_sec": 30273,
+            "day": "2026-03-02",
+            "mentions": 927,
+            "per_hour": 110.2368447131107
+          },
+          {
+            "airtime_sec": 29919,
+            "day": "2026-03-03",
+            "mentions": 863,
+            "per_hour": 103.84036899628998
+          },
+          {
+            "airtime_sec": 31065,
+            "day": "2026-03-04",
+            "mentions": 694,
+            "per_hour": 80.42491549975857
+          },
+          {
+            "airtime_sec": 30742,
+            "day": "2026-03-05",
+            "mentions": 649,
+            "per_hour": 76.00026023030382
+          },
+          {
+            "airtime_sec": 29424,
+            "day": "2026-03-06",
+            "mentions": 710,
+            "per_hour": 86.86786296900489
+          },
+          {
+            "airtime_sec": 28057,
+            "day": "2026-03-07",
+            "mentions": 655,
+            "per_hour": 84.04319777595609
+          },
+          {
+            "airtime_sec": 25907,
+            "day": "2026-03-08",
+            "mentions": 668,
+            "per_hour": 92.82433319180144
+          },
+          {
+            "airtime_sec": 30876,
+            "day": "2026-03-09",
+            "mentions": 638,
+            "per_hour": 74.38787407695297
+          },
+          {
+            "airtime_sec": 30087,
+            "day": "2026-03-10",
+            "mentions": 704,
+            "per_hour": 84.2357164223751
+          },
+          {
+            "airtime_sec": 29605,
+            "day": "2026-03-11",
+            "mentions": 640,
+            "per_hour": 77.824691775038
+          },
+          {
+            "airtime_sec": 31334,
+            "day": "2026-03-12",
+            "mentions": 495,
+            "per_hour": 56.87113040148082
+          },
+          {
+            "airtime_sec": 28659,
+            "day": "2026-03-13",
+            "mentions": 471,
+            "per_hour": 59.164660316131055
+          },
+          {
+            "airtime_sec": 24495,
+            "day": "2026-03-14",
+            "mentions": 530,
+            "per_hour": 77.89344764237599
+          },
+          {
+            "airtime_sec": 26601,
+            "day": "2026-03-15",
+            "mentions": 444,
+            "per_hour": 60.087966617796326
+          },
+          {
+            "airtime_sec": 28275,
+            "day": "2026-03-16",
+            "mentions": 506,
+            "per_hour": 64.42440318302387
+          },
+          {
+            "airtime_sec": 29773,
+            "day": "2026-03-17",
+            "mentions": 408,
+            "per_hour": 49.33328855002855
+          },
+          {
+            "airtime_sec": 30712,
+            "day": "2026-03-18",
+            "mentions": 477,
+            "per_hour": 55.91299817660849
+          },
+          {
+            "airtime_sec": 29863,
+            "day": "2026-03-19",
+            "mentions": 550,
+            "per_hour": 66.30278270769848
+          },
+          {
+            "airtime_sec": 29498,
+            "day": "2026-03-20",
+            "mentions": 340,
+            "per_hour": 41.49433859922706
+          },
+          {
+            "airtime_sec": 26936,
+            "day": "2026-03-21",
+            "mentions": 300,
+            "per_hour": 40.0950400950401
+          },
+          {
+            "airtime_sec": 26629,
+            "day": "2026-03-22",
+            "mentions": 406,
+            "per_hour": 54.8875286341958
+          },
+          {
+            "airtime_sec": 28970,
+            "day": "2026-03-23",
+            "mentions": 330,
+            "per_hour": 41.00793924749741
+          },
+          {
+            "airtime_sec": 28467,
+            "day": "2026-03-24",
+            "mentions": 301,
+            "per_hour": 38.06512804299715
+          },
+          {
+            "airtime_sec": 30054,
+            "day": "2026-03-25",
+            "mentions": 265,
+            "per_hour": 31.742862846875624
+          },
+          {
+            "airtime_sec": 31282,
+            "day": "2026-03-26",
+            "mentions": 382,
+            "per_hour": 43.96138354325171
+          },
+          {
+            "airtime_sec": 30523,
+            "day": "2026-03-27",
+            "mentions": 176,
+            "per_hour": 20.758116829931527
+          }
+        ],
+        "daily": [
+          {
+            "airtime_sec": 22147,
+            "day": "2026-01-31",
+            "mentions": 8,
+            "per_hour": 1.3004018602971057
+          },
+          {
+            "airtime_sec": 22992,
+            "day": "2026-02-01",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 26301,
+            "day": "2026-02-02",
+            "mentions": 31,
+            "per_hour": 4.243184669784418
+          },
+          {
+            "airtime_sec": 26541,
+            "day": "2026-02-03",
+            "mentions": 46,
+            "per_hour": 6.2394031875211935
+          },
+          {
+            "airtime_sec": 26462,
+            "day": "2026-02-04",
+            "mentions": 16,
+            "per_hour": 2.1767062202403444
+          },
+          {
+            "airtime_sec": 27526,
+            "day": "2026-02-05",
+            "mentions": 22,
+            "per_hour": 2.877279662864201
+          },
+          {
+            "airtime_sec": 27728,
+            "day": "2026-02-06",
+            "mentions": 9,
+            "per_hour": 1.1684939411425275
+          },
+          {
+            "airtime_sec": 26328,
+            "day": "2026-02-07",
+            "mentions": 1,
+            "per_hour": 0.13673655423883319
+          },
+          {
+            "airtime_sec": 26851,
+            "day": "2026-02-08",
+            "mentions": 1,
+            "per_hour": 0.1340732188745298
+          },
+          {
+            "airtime_sec": 25940,
+            "day": "2026-02-09",
+            "mentions": 28,
+            "per_hour": 3.8858905165767155
+          },
+          {
+            "airtime_sec": 30400,
+            "day": "2026-02-10",
+            "mentions": 7,
+            "per_hour": 0.8289473684210527
+          },
+          {
+            "airtime_sec": 27444,
+            "day": "2026-02-11",
+            "mentions": 27,
+            "per_hour": 3.5417577612592916
+          },
+          {
+            "airtime_sec": 25716,
+            "day": "2026-02-12",
+            "mentions": 19,
+            "per_hour": 2.659822678488101
+          },
+          {
+            "airtime_sec": 26601,
+            "day": "2026-02-13",
+            "mentions": 6,
+            "per_hour": 0.8119995488891395
+          },
+          {
+            "airtime_sec": 22477,
+            "day": "2026-02-14",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 22961,
+            "day": "2026-02-15",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 24552,
+            "day": "2026-02-16",
+            "mentions": 8,
+            "per_hour": 1.1730205278592376
+          },
+          {
+            "airtime_sec": 25385,
+            "day": "2026-02-17",
+            "mentions": 2,
+            "per_hour": 0.28363206618081543
+          },
+          {
+            "airtime_sec": 26838,
+            "day": "2026-02-18",
+            "mentions": 5,
+            "per_hour": 0.670690811535882
+          },
+          {
+            "airtime_sec": 25586,
+            "day": "2026-02-19",
+            "mentions": 202,
+            "per_hour": 28.421793168138827
+          },
+          {
+            "airtime_sec": 24625,
+            "day": "2026-02-20",
+            "mentions": 88,
+            "per_hour": 12.86497461928934
+          },
+          {
+            "airtime_sec": 21887,
+            "day": "2026-02-21",
+            "mentions": 20,
+            "per_hour": 3.2896239777036596
+          },
+          {
+            "airtime_sec": 27517,
+            "day": "2026-02-22",
+            "mentions": 8,
+            "per_hour": 1.046625722280772
+          },
+          {
+            "airtime_sec": 21840,
+            "day": "2026-02-23",
+            "mentions": 28,
+            "per_hour": 4.615384615384615
+          },
+          {
+            "airtime_sec": 25826,
+            "day": "2026-02-24",
+            "mentions": 12,
+            "per_hour": 1.6727329048245954
+          },
+          {
+            "airtime_sec": 25158,
+            "day": "2026-02-25",
+            "mentions": 101,
+            "per_hour": 14.452659193894586
+          },
+          {
+            "airtime_sec": 27108,
+            "day": "2026-02-26",
+            "mentions": 295,
+            "per_hour": 39.176626826029214
+          },
+          {
+            "airtime_sec": 30645,
+            "day": "2026-02-27",
+            "mentions": 313,
+            "per_hour": 36.76945668135095
+          },
+          {
+            "airtime_sec": 33821,
+            "day": "2026-02-28",
+            "mentions": 2,
+            "per_hour": 0.21288548534933915
+          },
+          {
+            "airtime_sec": 31381,
+            "day": "2026-03-01",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 30273,
+            "day": "2026-03-02",
+            "mentions": 5,
+            "per_hour": 0.5945892379347933
+          },
+          {
+            "airtime_sec": 29919,
+            "day": "2026-03-03",
+            "mentions": 114,
+            "per_hour": 13.71703599719242
+          },
+          {
+            "airtime_sec": 31065,
+            "day": "2026-03-04",
+            "mentions": 8,
+            "per_hour": 0.9270883631096088
+          },
+          {
+            "airtime_sec": 30742,
+            "day": "2026-03-05",
+            "mentions": 6,
+            "per_hour": 0.7026218203109752
+          },
+          {
+            "airtime_sec": 29424,
+            "day": "2026-03-06",
+            "mentions": 3,
+            "per_hour": 0.367047308319739
+          },
+          {
+            "airtime_sec": 28057,
+            "day": "2026-03-07",
+            "mentions": 22,
+            "per_hour": 2.8228249634672276
+          },
+          {
+            "airtime_sec": 25907,
+            "day": "2026-03-08",
+            "mentions": 1,
+            "per_hour": 0.13895858262245725
+          },
+          {
+            "airtime_sec": 30876,
+            "day": "2026-03-09",
+            "mentions": 5,
+            "per_hour": 0.582977069568597
+          },
+          {
+            "airtime_sec": 30087,
+            "day": "2026-03-10",
+            "mentions": 39,
+            "per_hour": 4.666467244989531
+          },
+          {
+            "airtime_sec": 29605,
+            "day": "2026-03-11",
+            "mentions": 27,
+            "per_hour": 3.2832291842594157
+          },
+          {
+            "airtime_sec": 31334,
+            "day": "2026-03-12",
+            "mentions": 4,
+            "per_hour": 0.4595646901129763
+          },
+          {
+            "airtime_sec": 28659,
+            "day": "2026-03-13",
+            "mentions": 6,
+            "per_hour": 0.7536899403328797
+          },
+          {
+            "airtime_sec": 24495,
+            "day": "2026-03-14",
+            "mentions": 8,
+            "per_hour": 1.1757501530924679
+          },
+          {
+            "airtime_sec": 26601,
+            "day": "2026-03-15",
+            "mentions": 6,
+            "per_hour": 0.8119995488891395
+          },
+          {
+            "airtime_sec": 28275,
+            "day": "2026-03-16",
+            "mentions": 1,
+            "per_hour": 0.1273209549071618
+          },
+          {
+            "airtime_sec": 29773,
+            "day": "2026-03-17",
+            "mentions": 6,
+            "per_hour": 0.7254895375004199
+          },
+          {
+            "airtime_sec": 30712,
+            "day": "2026-03-18",
+            "mentions": 2,
+            "per_hour": 0.23443605105496224
+          },
+          {
+            "airtime_sec": 29863,
+            "day": "2026-03-19",
+            "mentions": 1,
+            "per_hour": 0.12055051401399726
+          },
+          {
+            "airtime_sec": 29498,
+            "day": "2026-03-20",
+            "mentions": 1,
+            "per_hour": 0.12204217235066785
+          },
+          {
+            "airtime_sec": 26936,
+            "day": "2026-03-21",
+            "mentions": 3,
+            "per_hour": 0.40095040095040096
+          },
+          {
+            "airtime_sec": 26629,
+            "day": "2026-03-22",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 28970,
+            "day": "2026-03-23",
+            "mentions": 0,
+            "per_hour": 0.0
+          },
+          {
+            "airtime_sec": 28467,
+            "day": "2026-03-24",
+            "mentions": 1,
+            "per_hour": 0.12646221941195068
+          },
+          {
+            "airtime_sec": 30054,
+            "day": "2026-03-25",
+            "mentions": 40,
+            "per_hour": 4.791375524056698
+          },
+          {
+            "airtime_sec": 31282,
+            "day": "2026-03-26",
+            "mentions": 1,
+            "per_hour": 0.11508215587238668
+          },
+          {
+            "airtime_sec": 30523,
+            "day": "2026-03-27",
+            "mentions": 0,
+            "per_hour": 0.0
+          }
+        ],
+        "outcome": "less",
+        "percent_change": -79.0175910884864,
+        "trend_before": {
+          "after_against_first_half": -36.72364085255204,
+          "already_falling": false,
+          "first_half": {
+            "airtime_sec": 368977,
+            "mentions": 221,
+            "per_hour": 2.1562319602576854
+          },
+          "percent_change": 412.6160748948033,
+          "rising": true,
+          "second_half": {
+            "airtime_sec": 352405,
+            "mentions": 1082,
+            "per_hour": 11.053191640300223
+          }
+        },
+        "weeks": [
+          {
+            "airtime_sec": 179697,
+            "mentions": 132,
+            "per_hour": 2.6444514933471344,
+            "start": "2026-01-31"
+          },
+          {
+            "airtime_sec": 189280,
+            "mentions": 89,
+            "per_hour": 1.6927303465765005,
+            "start": "2026-02-07"
+          },
+          {
+            "airtime_sec": 172424,
+            "mentions": 305,
+            "per_hour": 6.368023013037628,
+            "start": "2026-02-14"
+          },
+          {
+            "airtime_sec": 179981,
+            "mentions": 777,
+            "per_hour": 15.541640506497908,
+            "start": "2026-02-21"
+          },
+          {
+            "airtime_sec": 216625,
+            "mentions": 138,
+            "per_hour": 2.2933641084824004,
+            "start": "2026-02-28"
+          },
+          {
+            "airtime_sec": 204525,
+            "mentions": 104,
+            "per_hour": 1.8305830583058307,
+            "start": "2026-03-07"
+          },
+          {
+            "airtime_sec": 199217,
+            "mentions": 25,
+            "per_hour": 0.45176867436011986,
+            "start": "2026-03-14"
+          },
+          {
+            "airtime_sec": 202861,
+            "mentions": 45,
+            "per_hour": 0.7985763650972834,
+            "start": "2026-03-21"
+          }
+        ],
+        "without_news_days": {
+          "after": {
+            "airtime_sec": 823228,
+            "mentions": 312,
+            "per_hour": 1.3643850792247105
+          },
+          "before": {
+            "airtime_sec": 588260,
+            "mentions": 304,
+            "per_hour": 1.860401863121749
+          },
+          "outcome": "less",
+          "percent_change": -26.661808597886676
+        }
+      },
+      "MSNBC": {
+        "after": {
+          "airtime_sec": 958460,
+          "mentions": 2532,
+          "per_hour": 9.510256035723973
+        },
+        "before": {
+          "airtime_sec": 928111,
+          "mentions": 9572,
+          "per_hour": 37.12831762580122
+        },
+        "checks": {
+          "first_day": {
+            "after": {
+              "airtime_sec": 926754,
+              "mentions": 2523,
+              "per_hour": 9.800659074576425
+            },
+            "before": {
+              "airtime_sec": 895888,
+              "mentions": 9389,
+              "per_hour": 37.728376761380886
+            },
+            "outcome": "less",
+            "percent_change": -74.02310961703375
+          },
+          "first_week": {
+            "after": {
+              "airtime_sec": 712991,
+              "mentions": 2052,
+              "per_hour": 10.360860095008212
+            },
+            "before": {
+              "airtime_sec": 697024,
+              "mentions": 7790,
+              "per_hour": 40.233908731980534
+            },
+            "outcome": "less",
+            "percent_change": -74.24843764490443
+          },
+          "peak_day": {
+            "after": {
+              "airtime_sec": 923996,
+              "mentions": 2212,
+              "per_hour": 8.618219126489725
+            },
+            "before": {
+              "airtime_sec": 895827,
+              "mentions": 8794,
+              "per_hour": 35.33985914691118
+            },
+            "left_out": [
+              "2026-02-19",
+              "2026-03-11"
+            ],
+            "outcome": "less",
+            "percent_change": -75.6133178384697
+          }
+        },
+        "checks_that_differ": [],
+        "context_daily": [
+          {
+            "airtime_sec": 32223,
+            "day": "2026-01-31",
+            "mentions": 29,
+            "per_hour": 3.2399217949911554
+          },
+          {
+            "airtime_sec": 32835,
+            "day": "2026-02-01",
+            "mentions": 13,
+            "per_hour": 1.425308359981727
+          },
+          {
+            "airtime_sec": 32933,
+            "day": "2026-02-02",
+            "mentions": 8,
+            "per_hour": 0.8745027783682021
+          },
+          {
+            "airtime_sec": 32562,
+            "day": "2026-02-03",
+            "mentions": 13,
+            "per_hour": 1.437258153676064
+          },
+          {
+            "airtime_sec": 33927,
+            "day": "2026-02-04",
+            "mentions": 9,
+            "per_hour": 0.9549915996109294
+          },
+          {
+            "airtime_sec": 33817,
+            "day": "2026-02-05",
+            "mentions": 23,
+            "per_hour": 2.448472661679037
+          },
+          {
+            "airtime_sec": 32790,
+            "day": "2026-02-06",
+            "mentions": 48,
+            "per_hour": 5.269899359560842
+          },
+          {
+            "airtime_sec": 31406,
+            "day": "2026-02-07",
+            "mentions": 36,
+            "per_hour": 4.12660001273642
+          },
+          {
+            "airtime_sec": 29983,
+            "day": "2026-02-08",
+            "mentions": 19,
+            "per_hour": 2.2812927325484442
+          },
+          {
+            "airtime_sec": 33822,
+            "day": "2026-02-09",
+            "mentions": 5,
+            "per_hour": 0.532197977647685
+          },
+          {
+            "airtime_sec": 34448,
+            "day": "2026-02-10",
+            "mentions": 7,
+            "per_hour": 0.7315373896888063
+          },
+          {
+            "airtime_sec": 34609,
+            "day": "2026-02-11",
+            "mentions": 5,
+            "per_hour": 0.5200959288046462
+          },
+          {
+            "airtime_sec": 33288,
+            "day": "2026-02-12",
+            "mentions": 17,
+            "per_hour": 1.8385003604902668
+          },
+          {
+            "airtime_sec": 33281,
+            "day": "2026-02-13",
+            "mentions": 6,
+            "per_hour": 0.6490189597668339
+          },
+          {
+            "airtime_sec": 30089,
+            "day": "2026-02-14",
+            "mentions": 8,
+            "per_hour": 0.9571604240752435
+          },
+          {
+            "airtime_sec": 30116,
+            "day": "2026-02-15",
+            "mentions": 27,
+            "per_hour": 3.227520255013946
+          },
+          {
+            "airtime_sec": 32557,
+            "day": "2026-02-16",
+            "mentions": 69,
+            "per_hour": 7.629695610774949
+          },
+          {
+            "airtime_sec": 32655,
+            "day": "2026-02-17",
+            "mentions": 75,
+            "per_hour": 8.268259072117592
+          },
+          {
+            "airtime_sec": 33192,
+            "day": "2026-02-18",
+            "mentions": 84,
+            "per_hour": 9.11062906724512
+          },
+          {
+            "airtime_sec": 32284,
+            "day": "2026-02-19",
+            "mentions": 112,
+            "per_hour": 12.489158716392021
+          },
+          {
+            "airtime_sec": 33431,
+            "day": "2026-02-20",
+            "mentions": 191,
+            "per_hour": 20.567736531961355
+          },
+          {
+            "airtime_sec": 35842,
+            "day": "2026-02-21",
+            "mentions": 109,
+            "per_hour": 10.948049774008147
+          },
+          {
+            "airtime_sec": 35688,
+            "day": "2026-02-22",
+            "mentions": 42,
+            "per_hour": 4.236718224613315
+          },
+          {
+            "airtime_sec": 32378,
+            "day": "2026-02-23",
+            "mentions": 147,
+            "per_hour": 16.34443140403978
+          },
+          {
+            "airtime_sec": 34249,
+            "day": "2026-02-24",
+            "mentions": 123,
+            "per_hour": 12.928844637799644
+          },
+          {
+            "airtime_sec": 32742,
+            "day": "2026-02-25",
+            "mentions": 151,
+            "per_hour": 16.602528862012093
+          },
+          {
+            "airtime_sec": 33998,
+            "day": "2026-02-26",
+            "mentions": 195,
+            "per_hour": 20.648273427848697
+          },
+          {
+            "airtime_sec": 36966,
+            "day": "2026-02-27",
+            "mentions": 200,
+            "per_hour": 19.477357571822758
+          },
+          {
+            "airtime_sec": 31706,
+            "day": "2026-02-28",
+            "mentions": 1259,
+            "per_hour": 142.9508610357661
+          },
+          {
+            "airtime_sec": 34920,
+            "day": "2026-03-01",
+            "mentions": 1382,
+            "per_hour": 142.4742268041237
+          },
+          {
+            "airtime_sec": 35807,
+            "day": "2026-03-02",
+            "mentions": 1073,
+            "per_hour": 107.87834780908761
+          },
+          {
+            "airtime_sec": 38224,
+            "day": "2026-03-03",
+            "mentions": 495,
+            "per_hour": 46.61992465466722
+          },
+          {
+            "airtime_sec": 34949,
+            "day": "2026-03-04",
+            "mentions": 635,
+            "per_hour": 65.40959684111134
+          },
+          {
+            "airtime_sec": 35856,
+            "day": "2026-03-05",
+            "mentions": 573,
+            "per_hour": 57.53012048192771
+          },
+          {
+            "airtime_sec": 34007,
+            "day": "2026-03-06",
+            "mentions": 629,
+            "per_hour": 66.58629105772341
+          },
+          {
+            "airtime_sec": 33088,
+            "day": "2026-03-07",
+            "mentions": 601,
+            "per_hour": 65.38926499032883
+          },
+          {
+            "airtime_sec": 31392,
+            "day": "2026-03-08",
+            "mentions": 465,
+            "per_hour": 53.325688073394495
+          },
+          {
+            "airtime_sec": 33285,
+            "day": "2026-03-09",
+            "mentions": 574,
+            "per_hour": 62.08201892744479
+          },
+          {
+            "airtime_sec": 35303,
+            "day": "2026-03-10",
+            "mentions": 641,
+            "per_hour": 65.36554966999972
+          },
+          {
+            "airtime_sec": 34464,
+            "day": "2026-03-11",
+            "mentions": 688,
+            "per_hour": 71.86629526462396
+          },
+          {
+            "airtime_sec": 35169,
+            "day": "2026-03-12",
+            "mentions": 521,
+            "per_hour": 53.33105860274674
+          },
+          {
+            "airtime_sec": 35469,
+            "day": "2026-03-13",
+            "mentions": 600,
+            "per_hour": 60.89824917533621
+          },
+          {
+            "airtime_sec": 32694,
+            "day": "2026-03-14",
+            "mentions": 397,
+            "per_hour": 43.71444301706735
+          },
+          {
+            "airtime_sec": 33001,
+            "day": "2026-03-15",
+            "mentions": 460,
+            "per_hour": 50.1802975667404
+          },
+          {
+            "airtime_sec": 30367,
+            "day": "2026-03-16",
+            "mentions": 398,
+            "per_hour": 47.182797115289624
+          },
+          {
+            "airtime_sec": 34656,
+            "day": "2026-03-17",
+            "mentions": 620,
+            "per_hour": 64.40443213296399
+          },
+          {
+            "airtime_sec": 35283,
+            "day": "2026-03-18",
+            "mentions": 540,
+            "per_hour": 55.09735566703512
+          },
+          {
+            "airtime_sec": 34041,
+            "day": "2026-03-19",
+            "mentions": 572,
+            "per_hour": 60.491759936547105
+          },
+          {
+            "airtime_sec": 34363,
+            "day": "2026-03-20",
+            "mentions": 570,
+            "per_hour": 59.71539155487007
+          },
+          {
+            "airtime_sec": 33317,
+            "day": "2026-03-21",
+            "mentions": 384,
+            "per_hour": 41.49233124230873
+          },
+          {
+            "airtime_sec": 32990,
+            "day": "2026-03-22",
+            "mentions": 396,
+            "per_hour": 43.21309487723553
+          },
+          {
+            "airtime_sec": 33319,
+            "day": "2026-03-23",
+            "mentions": 400,
+            "per_hour": 43.218583991116176
+          },
+          {
+            "airtime_sec": 34507,
+            "day": "2026-03-24",
+            "mentions": 470,
+            "per_hour": 49.03352942881155
+          },
+          {
+            "airtime_sec": 34449,
+            "day": "2026-03-25",
+            "mentions": 458,
+            "per_hour": 47.86205695375773
+          },
+          {
+            "airtime_sec": 34920,
+            "day": "2026-03-26",
+            "mentions": 541,
+            "per_hour": 55.77319587628866
+          },
+          {
+            "airtime_sec": 36914,
+            "day": "2026-03-27",
+            "mentions": 459,
+            "per_hour": 44.76350436148886
+          }
+        ],
+        "daily": [
+          {
+            "airtime_sec": 32223,
+            "day": "2026-01-31",
+            "mentions": 183,
+            "per_hour": 20.445023740806256
+          },
+          {
+            "airtime_sec": 32835,
+            "day": "2026-02-01",
+            "mentions": 95,
+            "per_hour": 10.415714938328003
+          },
+          {
+            "airtime_sec": 32933,
+            "day": "2026-02-02",
+            "mentions": 513,
+            "per_hour": 56.07749066286096
+          },
+          {
+            "airtime_sec": 32562,
+            "day": "2026-02-03",
+            "mentions": 191,
+            "per_hour": 21.116639027086787
+          },
+          {
+            "airtime_sec": 33927,
+            "day": "2026-02-04",
+            "mentions": 296,
+            "per_hour": 31.40861260942612
+          },
+          {
+            "airtime_sec": 33817,
+            "day": "2026-02-05",
+            "mentions": 158,
+            "per_hour": 16.81994263240382
+          },
+          {
+            "airtime_sec": 32790,
+            "day": "2026-02-06",
+            "mentions": 346,
+            "per_hour": 37.987191216834404
+          },
+          {
+            "airtime_sec": 31406,
+            "day": "2026-02-07",
+            "mentions": 301,
+            "per_hour": 34.50296121760173
+          },
+          {
+            "airtime_sec": 29983,
+            "day": "2026-02-08",
+            "mentions": 189,
+            "per_hour": 22.69285928692926
+          },
+          {
+            "airtime_sec": 33822,
+            "day": "2026-02-09",
+            "mentions": 505,
+            "per_hour": 53.75199574241618
+          },
+          {
+            "airtime_sec": 34448,
+            "day": "2026-02-10",
+            "mentions": 481,
+            "per_hour": 50.267069205759405
+          },
+          {
+            "airtime_sec": 34609,
+            "day": "2026-02-11",
+            "mentions": 617,
+            "per_hour": 64.17983761449334
+          },
+          {
+            "airtime_sec": 33288,
+            "day": "2026-02-12",
+            "mentions": 373,
+            "per_hour": 40.33886085075703
+          },
+          {
+            "airtime_sec": 33281,
+            "day": "2026-02-13",
+            "mentions": 317,
+            "per_hour": 34.28983504101439
+          },
+          {
+            "airtime_sec": 30089,
+            "day": "2026-02-14",
+            "mentions": 197,
+            "per_hour": 23.57007544285287
+          },
+          {
+            "airtime_sec": 30116,
+            "day": "2026-02-15",
+            "mentions": 215,
+            "per_hour": 25.70062425288883
+          },
+          {
+            "airtime_sec": 32557,
+            "day": "2026-02-16",
+            "mentions": 379,
+            "per_hour": 41.908038209908774
+          },
+          {
+            "airtime_sec": 32655,
+            "day": "2026-02-17",
+            "mentions": 230,
+            "per_hour": 25.355994487827285
+          },
+          {
+            "airtime_sec": 33192,
+            "day": "2026-02-18",
+            "mentions": 550,
+            "per_hour": 59.6529284164859
+          },
+          {
+            "airtime_sec": 32284,
+            "day": "2026-02-19",
+            "mentions": 778,
+            "per_hour": 86.75504894065172
+          },
+          {
+            "airtime_sec": 33431,
+            "day": "2026-02-20",
+            "mentions": 224,
+            "per_hour": 24.121324519158865
+          },
+          {
+            "airtime_sec": 35842,
+            "day": "2026-02-21",
+            "mentions": 173,
+            "per_hour": 17.37626248535238
+          },
+          {
+            "airtime_sec": 35688,
+            "day": "2026-02-22",
+            "mentions": 158,
+            "per_hour": 15.93813046402152
+          },
+          {
+            "airtime_sec": 32378,
+            "day": "2026-02-23",
+            "mentions": 169,
+            "per_hour": 18.79053678423621
+          },
+          {
+            "airtime_sec": 34249,
+            "day": "2026-02-24",
+            "mentions": 281,
+            "per_hour": 29.536628806680486
+          },
+          {
+            "airtime_sec": 32742,
+            "day": "2026-02-25",
+            "mentions": 346,
+            "per_hour": 38.042880703683345
+          },
+          {
+            "airtime_sec": 33998,
+            "day": "2026-02-26",
+            "mentions": 628,
+            "per_hour": 66.49802929584094
+          },
+          {
+            "airtime_sec": 36966,
+            "day": "2026-02-27",
+            "mentions": 679,
+            "per_hour": 66.12562895633826
+          },
+          {
+            "airtime_sec": 31706,
+            "day": "2026-02-28",
+            "mentions": 9,
+            "per_hour": 1.021888601526525
+          },
+          {
+            "airtime_sec": 34920,
+            "day": "2026-03-01",
+            "mentions": 5,
+            "per_hour": 0.5154639175257731
+          },
+          {
+            "airtime_sec": 35807,
+            "day": "2026-03-02",
+            "mentions": 66,
+            "per_hour": 6.635574049766805
+          },
+          {
+            "airtime_sec": 38224,
+            "day": "2026-03-03",
+            "mentions": 79,
+            "per_hour": 7.440351611552951
+          },
+          {
+            "airtime_sec": 34949,
+            "day": "2026-03-04",
+            "mentions": 117,
+            "per_hour": 12.051846977023663
+          },
+          {
+            "airtime_sec": 35856,
+            "day": "2026-03-05",
+            "mentions": 94,
+            "per_hour": 9.437751004016064
+          },
+          {
+            "airtime_sec": 34007,
+            "day": "2026-03-06",
+            "mentions": 110,
+            "per_hour": 11.644661393242568
+          },
+          {
+            "airtime_sec": 33088,
+            "day": "2026-03-07",
+            "mentions": 62,
+            "per_hour": 6.745647969052224
+          },
+          {
+            "airtime_sec": 31392,
+            "day": "2026-03-08",
+            "mentions": 79,
+            "per_hour": 9.059633027522937
+          },
+          {
+            "airtime_sec": 33285,
+            "day": "2026-03-09",
+            "mentions": 79,
+            "per_hour": 8.544389364578638
+          },
+          {
+            "airtime_sec": 35303,
+            "day": "2026-03-10",
+            "mentions": 104,
+            "per_hour": 10.605330991700422
+          },
+          {
+            "airtime_sec": 34464,
+            "day": "2026-03-11",
+            "mentions": 320,
+            "per_hour": 33.42618384401114
+          },
+          {
+            "airtime_sec": 35169,
+            "day": "2026-03-12",
+            "mentions": 87,
+            "per_hour": 8.905570246523927
+          },
+          {
+            "airtime_sec": 35469,
+            "day": "2026-03-13",
+            "mentions": 71,
+            "per_hour": 7.206292819081451
+          },
+          {
+            "airtime_sec": 32694,
+            "day": "2026-03-14",
+            "mentions": 225,
+            "per_hour": 24.77518810790971
+          },
+          {
+            "airtime_sec": 33001,
+            "day": "2026-03-15",
+            "mentions": 85,
+            "per_hour": 9.272446289506378
+          },
+          {
+            "airtime_sec": 30367,
+            "day": "2026-03-16",
+            "mentions": 48,
+            "per_hour": 5.690387591793724
+          },
+          {
+            "airtime_sec": 34656,
+            "day": "2026-03-17",
+            "mentions": 45,
+            "per_hour": 4.674515235457064
+          },
+          {
+            "airtime_sec": 35283,
+            "day": "2026-03-18",
+            "mentions": 72,
+            "per_hour": 7.346314088938016
+          },
+          {
+            "airtime_sec": 34041,
+            "day": "2026-03-19",
+            "mentions": 250,
+            "per_hour": 26.438706265973384
+          },
+          {
+            "airtime_sec": 34363,
+            "day": "2026-03-20",
+            "mentions": 78,
+            "per_hour": 8.17157989698222
+          },
+          {
+            "airtime_sec": 33317,
+            "day": "2026-03-21",
+            "mentions": 91,
+            "per_hour": 9.83281808085962
+          },
+          {
+            "airtime_sec": 32990,
+            "day": "2026-03-22",
+            "mentions": 49,
+            "per_hour": 5.347074871173083
+          },
+          {
+            "airtime_sec": 33319,
+            "day": "2026-03-23",
+            "mentions": 16,
+            "per_hour": 1.728743359644647
+          },
+          {
+            "airtime_sec": 34507,
+            "day": "2026-03-24",
+            "mentions": 82,
+            "per_hour": 8.554785985452227
+          },
+          {
+            "airtime_sec": 34449,
+            "day": "2026-03-25",
+            "mentions": 133,
+            "per_hour": 13.898806931986414
+          },
+          {
+            "airtime_sec": 34920,
+            "day": "2026-03-26",
+            "mentions": 37,
+            "per_hour": 3.814432989690722
+          },
+          {
+            "airtime_sec": 36914,
+            "day": "2026-03-27",
+            "mentions": 39,
+            "per_hour": 3.803435011106897
+          }
+        ],
+        "outcome": "less",
+        "percent_change": -74.38543773630319,
+        "trend_before": {
+          "after_against_first_half": -73.26873853568358,
+          "already_falling": false,
+          "first_half": {
+            "airtime_sec": 461924,
+            "mentions": 4565,
+            "per_hour": 35.577281111178465
+          },
+          "percent_change": 8.679386495645192,
+          "rising": false,
+          "second_half": {
+            "airtime_sec": 466187,
+            "mentions": 5007,
+            "per_hour": 38.66517084345981
+          }
+        },
+        "weeks": [
+          {
+            "airtime_sec": 231087,
+            "mentions": 1782,
+            "per_hour": 27.760973139986238,
+            "start": "2026-01-31"
+          },
+          {
+            "airtime_sec": 230837,
+            "mentions": 2783,
+            "per_hour": 43.40205426339798,
+            "start": "2026-02-07"
+          },
+          {
+            "airtime_sec": 224324,
+            "mentions": 2573,
+            "per_hour": 41.29205969936342,
+            "start": "2026-02-14"
+          },
+          {
+            "airtime_sec": 241863,
+            "mentions": 2434,
+            "per_hour": 36.22877414073256,
+            "start": "2026-02-21"
+          },
+          {
+            "airtime_sec": 245469,
+            "mentions": 480,
+            "per_hour": 7.039585446634809,
+            "start": "2026-02-28"
+          },
+          {
+            "airtime_sec": 238170,
+            "mentions": 802,
+            "per_hour": 12.12243355586346,
+            "start": "2026-03-07"
+          },
+          {
+            "airtime_sec": 234405,
+            "mentions": 803,
+            "per_hour": 12.332501439815704,
+            "start": "2026-03-14"
+          },
+          {
+            "airtime_sec": 240416,
+            "mentions": 447,
+            "per_hour": 6.693398109942766,
+            "start": "2026-03-21"
+          }
+        ],
+        "without_news_days": {
+          "after": {
+            "airtime_sec": 958460,
+            "mentions": 2532,
+            "per_hour": 9.510256035723973
+          },
+          "before": {
+            "airtime_sec": 758690,
+            "mentions": 6917,
+            "per_hour": 32.82131041663921
+          },
+          "outcome": "less",
+          "percent_change": -71.02414280539323
+        }
+      }
+    },
+    "data_kind": "observed",
+    "days": [
+      "2026-01-31",
+      "2026-03-27"
+    ],
+    "event_date": "2026-02-28",
+    "match_check": {
+      "CNN": {
+        "checked": 100,
+        "wrong_or_unclear": 0,
+        "wrong_or_unclear_by_window": {
+          "after": 0,
+          "before": 0
+        }
+      },
+      "FOXNEWS": {
+        "checked": 100,
+        "wrong_or_unclear": 6,
+        "wrong_or_unclear_by_window": {
+          "after": 6,
+          "before": 0
+        }
+      },
+      "MSNBC": {
+        "checked": 100,
+        "wrong_or_unclear": 0,
+        "wrong_or_unclear_by_window": {
+          "after": 0,
+          "before": 0
+        }
+      }
+    },
+    "runs_that_match": [
+      "tv_run_1.csv",
+      "tv_run_2.csv"
+    ],
+    "schema": 1,
+    "term": "Epstein"
+  },
+  "result_sha256": "edd29f71717dca88ccf8587458647eed9573b8e7d65145a4b7821931fa682632",
+  "schema": 1
+}

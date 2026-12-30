@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "data_kind": "observed",
+  "story": "Jeffrey Epstein or his case",
+  "term": "Epstein",
+  "context_term": "Iran",
+  "event": {
+    "name": "Operation Epic Fury",
+    "date": "2026-02-28",
+    "url": "https://www.dvidshub.net/news/printable/559169",
+    "note": "The first strikes came at 1:15 a.m. Eastern. The archive’s day starts at 3 a.m., so the first 1 hour 45 minutes count as before.",
+    "before_note": "The four weeks before ended with the Clinton depositions on February 26 and 27, when mentions jumped."
+  },
+  "before_start": "2026-01-31",
+  "source": {
+    "name": "Television News Explorer",
+    "url": "https://tvnewsexplorer.gdeltproject.org/",
+    "credit": "Run by the GDELT Project, using the Internet Archive’s TV News Archive. Credits:",
+    "credits": [
+      {
+        "name": "GDELT Project",
+        "url": "https://www.gdeltproject.org/"
+      },
+      {
+        "name": "Internet Archive TV News Archive",
+        "url": "https://archive.org/details/tv"
+      }
+    ]
+  },
+  "channels": [
+    {
+      "id": "CNN",
+      "name": "CNN"
+    },
+    {
+      "id": "FOXNEWS",
+      "name": "Fox News"
+    },
+    {
+      "id": "MSNBC",
+      "name": "MSNBC (now MS NOW)"
+    }
+  ],
+  "airtime": "tv_airtime.csv",
+  "runs": [
+    {
+      "counts": "tv_run_1.csv",
+      "started_at": "2026-12-30T16:58:03+00:00",
+      "finished_at": "2026-12-30T16:58:08+00:00"
+    },
+    {
+      "counts": "tv_run_2.csv",
+      "started_at": "2026-12-30T18:00:05+00:00",
+      "finished_at": "2026-12-30T18:02:26+00:00"
+    }
+  ],
+  "match_check": {
+    "excerpts": "tv_excerpts_checked.csv",
+    "available": {
+      "CNN": {
+        "before": 5838,
+        "after": 554
+      },
+      "FOXNEWS": {
+        "before": 1303,
+        "after": 312
+      },
+      "MSNBC": {
+        "before": 9572,
+        "after": 2532
+      }
+    },
+    "note": "The wrong ones appear to refer to the commentator Julian Epstein. Counting him makes the drop on that channel look slightly smaller. Each period’s 50 excerpts came from randomly chosen hours, up to five from each hour.",
+    "seed": "epic-fury-2026-12-30, and epic-fury-2026-12-30-replacements for the 11 replaced excerpts"
+  },
+  "developments": [
+    {
+      "date": "2026-01-30",
+      "label": "Justice Department releases more records",
+      "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+    },
+    {
+      "date": "2026-02-19",
+      "label": "House committee releases the Wexner deposition video",
+      "url": "https://oversight.house.gov/release/oversight-committee-releases-les-wexner-deposition-video/"
+    },
+    {
+      "date": "2026-02-26",
+      "when": "February 26 and 27",
+      "label": "Hillary and Bill Clinton depositions",
+      "url": "https://oversight.house.gov/release/oversight-committee-releases-bill-and-hillary-clinton-deposition-videos/"
+    },
+    {
+      "date": "2026-03-02",
+      "label": "House committee releases the Clinton deposition videos",
+      "url": "https://oversight.house.gov/release/oversight-committee-releases-bill-and-hillary-clinton-deposition-videos/"
+    },
+    {
+      "date": "2026-03-17",
+      "label": "House committee subpoenas Attorney General Bondi",
+      "url": "https://oversight.house.gov/release/chairman-comer-issues-subpoena-to-attorney-general-pam-bondi/"
+    }
+  ],
+  "changes_after_counts": [
+    "The start of each day. The method first described the archive’s days as UTC. On 20 days checked for CNN and Fox News, daily totals matched individual clips exactly only when days started at 3 a.m. Eastern. MSNBC was not checked. The daily totals did not change, and 11 of the 300 checked excerpts were replaced because they fell in the wrong period.",
+    "The number of wrong excerpts in each period. This was added because all of them were on one channel in one period. No count, cutoff or result wording changed.",
+    "The starting-point note under each result. A review found that the four weeks before ended on a news spike, which makes some drops look larger. We added the comparison with only the first two weeks.",
+    "Clearer explanations of recorded hours, the first strikes and the limits of the evidence, plus years and credits. These changed no figures.",
+    "The opening of each channel’s section. We rewrote it in plainer English. The numbers and result labels did not change.",
+    "The limitations, the “How to challenge this” section and the check that leaves out five big news days. We added these after looking for weaknesses in our own work. That check makes the Fox News drop much smaller. The main results did not change."
+  ],
+  "news_days": [
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27"
+  ],
+  "limitations": [
+    {
+      "title": "We have nothing to compare this with yet.",
+      "text": "Many stories probably lose airtime when a war begins, and most fade in time anyway. Until we measure other events and ordinary dates the same way, we can’t say whether these drops are unusual."
+    },
+    {
+      "title": "We started from a busy stretch.",
+      "text": "The four weeks before ended with the Clinton depositions, so a later drop looks bigger.",
+      "news_days": true
+    },
+    {
+      "title": "There may have been less Epstein news afterward.",
+      "text": "We don’t measure how much news the story produced. We can’t tell “TV paid less attention” apart from “less happened”."
+    },
+    {
+      "title": "The war may not explain all of it.",
+      "text": "By the fourth week, mentions of Iran had fallen by about half or more from their first-week level, yet mentions of Epstein had not returned to their earlier level. The story may have been cooling on its own."
+    }
+  ],
+  "challenges": [
+    {
+      "title": "Check our math.",
+      "text": "Each channel’s rate is its mentions divided by its recorded hours. The daily numbers are in a file that opens in any spreadsheet."
+    },
+    {
+      "title": "Repeat our search.",
+      "text": "Search “Epstein” in the Television News Explorer for the same dates and channels. Search one week at a time, because long searches can hit a limit. Tell us if your counts differ."
+    },
+    {
+      "title": "Change our choices.",
+      "text": "Try different dates, a cutoff other than 25%, or another search word. Does the result hold?"
+    },
+    {
+      "title": "Offer another explanation.",
+      "text": "What else changed around February 28? What evidence would tell your explanation apart from ours?"
+    },
+    {
+      "title": "Look for a similar drop.",
+      "text": "Pick a story and a date with no major event. If its mentions fall just as much, that weakens the idea that this drop was unusual."
+    }
+  ]
+}

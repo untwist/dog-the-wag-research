@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>$heading | $name</title>
+<style>
+:root { color-scheme:light; --ink:$ink; --paper:$paper; --rule:#b0b8b6; --bar:#2a78d6; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--paper); font:1rem/1.55 system-ui,sans-serif; }
+header, main, footer { max-width:56rem; margin:auto; padding:1.25rem clamp(1rem,4vw,3rem); }
+header { border-bottom:1px solid var(--rule); }
+h1, h2, h3 { font-family:Georgia,serif; line-height:1.15; letter-spacing:-.02em; }
+h1 { font-size:clamp(1.8rem,5vw,2.8rem); margin:.5em 0; }
+h2 { font-size:1.6rem; margin:0 0 .4em; }
+h3 { font-size:1.15rem; margin:1.2rem 0 .4rem; }
+li { margin:.35rem 0; }
+p, li { max-width:75ch; }
+p { margin:.7rem 0; }
+a { color:inherit; text-underline-offset:.18em; overflow-wrap:anywhere; }
+a:focus-visible, summary:focus-visible, .study-table:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+.kind { margin:1rem 0; padding:.6rem .8rem; font-weight:700; background:#e3ece9; }
+[data-kind="synthetic"] .kind { background:#ffda8b; }
+.channel { margin:1.5rem 0; padding:1.25rem clamp(1rem,3vw,2rem); background:#fff; border:1px solid var(--rule); }
+[data-kind="synthetic"] .channel { border:2px dashed $accent; }
+.finding { font-size:1.25rem; font-weight:700; line-height:1.35; }
+.caution { padding:.6rem .8rem; border-left:4px solid var(--ink); background:var(--paper); }
+figure { margin:1.25rem 0; }
+figcaption { font-size:.9rem; margin-bottom:.4rem; }
+svg { display:block; width:100%; overflow:visible; }
+svg text { font:700 12px system-ui,sans-serif; fill:var(--ink); }
+.bar { fill:var(--bar); }
+.hit { fill:transparent; }
+g:hover .hit { fill:#e3ece9; }
+.grid { stroke:#dfe4e2; }
+.base { stroke:var(--rule); }
+.event { stroke:var(--ink); stroke-width:2; }
+.halves { display:grid; grid-template-columns:1fr 1fr; gap:.5rem; font-size:.85rem; margin-top:.35rem; }
+.study-table { overflow-x:auto; margin:1rem 0; }
+table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:.92rem; }
+caption { text-align:left; font-weight:700; margin-bottom:.35rem; }
+th, td { padding:.4rem .35rem; border-bottom:1px solid var(--rule); text-align:right; vertical-align:top; }
+th:first-child { text-align:left; font-weight:400; }
+details th:first-child { white-space:nowrap; }
+@media (max-width:30rem) { table { font-size:.82rem; } th, td { padding-inline:.2rem; } }
+thead th { font-weight:700; }
+summary { cursor:pointer; font-weight:700; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; padding:.75rem; background:#fff; }
+code { display:block; overflow-wrap:anywhere; font-size:.85em; }
+</style>
+</head>
+<body data-kind="$kind">
+<header><strong>$name</strong></header>
+<main>
+<p class="kind">$banner</p>
+<h1>$heading</h1>
+<p>$event began on $event_date. $event_note This page compares the four weeks before with the four weeks from that day, one channel at a time. We counted how many times each channel said the name, then divided by the hours of TV the archive recorded. That keeps the comparison fair, because the archive recorded more hours in some weeks than others.</p>
+<p><strong>This shows whether mentions changed, not why.</strong> It can’t show that anyone meant to distract from the story. $before_note</p>
+<p>We say “more often” or “less often” only when the change is 25% or more. Each day runs from 3 a.m. to 3 a.m. Eastern Time, because that is how the archive counts days.</p>
+$channels
+<h2>Developments in the story</h2>
+<p>The numbers above each chart mark these dates. The list was chosen before the counts were seen and is not complete. Each chart has its own scale, so bar heights can’t be compared between channels.</p>
+<ol>$developments</ol>
+<h2>Limitations of this study</h2>
+$limits
+$challenges
+$changes
+<h2>Source</h2>
+<p>$source. $credit</p>
+<p>Counts collected on $collected.</p>
+<details><summary>Reproduce this result</summary>
+<p>Run this from the top folder of the repository. It needs Python 3.10 or later.</p><pre>$command</pre>
+<p>Result SHA-256 <code>$result_sha</code></p>
+<p>Inputs with SHA-256</p><ul>$files</ul></details>
+</main>
+<footer>$attribution</footer>
+</body>
+</html>
