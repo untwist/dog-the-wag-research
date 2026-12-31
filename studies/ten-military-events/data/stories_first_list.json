@@ -1,0 +1,842 @@
+[
+  {
+    "date": "2010-10-30",
+    "kind": "ordinary",
+    "matched_event": "2011-03-19",
+    "stories": [
+      {
+        "article": "Don't ask, don't tell",
+        "listed_as": "Don't ask, don't tell",
+        "days_listed": 2,
+        "first_listed": "2010-09-09",
+        "search": "Don't Ask, Don't Tell"
+      },
+      {
+        "article": "Dove World Outreach Center Quran-burning controversy",
+        "listed_as": "Dove World Outreach Center Quran-burning controversy",
+        "days_listed": 2,
+        "first_listed": "2010-09-11",
+        "search": "Quran burning"
+      },
+      {
+        "article": "Teresa Lewis",
+        "listed_as": "Teresa Lewis",
+        "days_listed": 2,
+        "first_listed": "2010-09-17",
+        "search": "Teresa Lewis"
+      }
+    ]
+  },
+  {
+    "date": "2011-03-19",
+    "kind": "event",
+    "matched_event": "2011-03-19",
+    "stories": [
+      {
+        "article": "Chelsea Manning",
+        "listed_as": "Chelsea Manning",
+        "days_listed": 3,
+        "first_listed": "2011-01-24",
+        "search": "Bradley Manning"
+      },
+      {
+        "article": "Affordable Care Act",
+        "listed_as": "Affordable Care Act",
+        "days_listed": 2,
+        "first_listed": "2011-02-02",
+        "search": "Affordable Care Act"
+      },
+      {
+        "article": "Patriot Act",
+        "listed_as": "Patriot Act",
+        "days_listed": 2,
+        "first_listed": "2011-02-08",
+        "search": "Patriot Act"
+      }
+    ]
+  },
+  {
+    "date": "2011-07-23",
+    "kind": "ordinary",
+    "matched_event": "2011-03-19",
+    "stories": [
+      {
+        "article": "Anthony Weiner",
+        "listed_as": "Anthony Weiner",
+        "days_listed": 2,
+        "first_listed": "2011-06-06",
+        "search": "Weiner"
+      },
+      {
+        "article": "Kidnapping of Jaycee Dugard",
+        "listed_as": "Kidnapping of Jaycee Lee Dugard",
+        "days_listed": 1,
+        "first_listed": "2011-06-02",
+        "search": "Dugard"
+      },
+      {
+        "article": "Mitt Romney",
+        "listed_as": "Mitt Romney",
+        "days_listed": 1,
+        "first_listed": "2011-06-02",
+        "search": "Romney"
+      }
+    ]
+  },
+  {
+    "date": "2014-03-14",
+    "kind": "ordinary",
+    "matched_event": "2014-08-08",
+    "stories": [
+      {
+        "article": "Justin Bieber",
+        "listed_as": "Justin Bieber",
+        "days_listed": 2,
+        "first_listed": "2014-01-23",
+        "search": "Bieber"
+      },
+      {
+        "article": "Kim Guadagno",
+        "listed_as": "Kim Guadagno",
+        "days_listed": 1,
+        "first_listed": "2014-01-20",
+        "search": "Guadagno"
+      },
+      {
+        "article": "Bob McDonnell",
+        "listed_as": "Bob McDonnell",
+        "days_listed": 1,
+        "first_listed": "2014-01-21",
+        "search": "McDonnell"
+      }
+    ]
+  },
+  {
+    "date": "2014-08-08",
+    "kind": "event",
+    "matched_event": "2014-08-08",
+    "stories": [
+      {
+        "article": "Guccifer",
+        "listed_as": "Guccifer",
+        "days_listed": 1,
+        "first_listed": "2014-06-13",
+        "search": "Guccifer"
+      },
+      {
+        "article": "Washington Redskins name controversy",
+        "listed_as": "Washington Redskins name controversy",
+        "days_listed": 1,
+        "first_listed": "2014-06-18",
+        "search": "Redskins"
+      },
+      {
+        "article": "Alice Corp. v. CLS Bank International",
+        "listed_as": "Alice Corp. v. CLS Bank International",
+        "days_listed": 1,
+        "first_listed": "2014-06-19",
+        "search": "Alice Corp"
+      }
+    ]
+  },
+  {
+    "date": "2014-12-12",
+    "kind": "ordinary",
+    "matched_event": "2014-08-08",
+    "stories": [
+      {
+        "article": "2014 Marysville Pilchuck High School shooting",
+        "listed_as": "2014 Marysville Pilchuck High School shooting",
+        "days_listed": 2,
+        "first_listed": "2014-10-24",
+        "search": "Pilchuck"
+      },
+      {
+        "article": "Eric Frein",
+        "listed_as": "Eric Frein",
+        "days_listed": 1,
+        "first_listed": "2014-10-30",
+        "search": "Frein"
+      },
+      {
+        "article": "Thomas Menino",
+        "listed_as": "Thomas Menino",
+        "days_listed": 1,
+        "first_listed": "2014-10-30",
+        "search": "Menino"
+      }
+    ]
+  },
+  {
+    "date": "2016-05-25",
+    "kind": "ordinary",
+    "matched_event": "2016-10-12",
+    "stories": [
+      {
+        "article": "Donald Trump",
+        "listed_as": "Donald Trump",
+        "days_listed": 8,
+        "first_listed": "2016-03-30",
+        "search": "Trump"
+      },
+      {
+        "article": "Ted Cruz",
+        "listed_as": "Ted Cruz",
+        "days_listed": 4,
+        "first_listed": "2016-03-31",
+        "search": "Cruz"
+      },
+      {
+        "article": "Bernie Sanders",
+        "listed_as": "Bernie Sanders",
+        "days_listed": 4,
+        "first_listed": "2016-04-05",
+        "search": "Sanders"
+      }
+    ]
+  },
+  {
+    "date": "2016-10-12",
+    "kind": "event",
+    "matched_event": "2016-10-12",
+    "stories": [
+      {
+        "article": "Donald Trump",
+        "listed_as": "Donald Trump",
+        "days_listed": 2,
+        "first_listed": "2016-08-19",
+        "search": "Trump"
+      },
+      {
+        "article": "Chris Brown",
+        "listed_as": "Chris Brown",
+        "days_listed": 2,
+        "first_listed": "2016-08-30",
+        "search": "Chris Brown"
+      },
+      {
+        "article": "Gary Johnson",
+        "listed_as": "Gary Johnson",
+        "days_listed": 2,
+        "first_listed": "2016-09-04",
+        "search": "Gary Johnson"
+      }
+    ]
+  },
+  {
+    "date": "2016-12-21",
+    "kind": "ordinary",
+    "matched_event": "2016-10-12",
+    "stories": [
+      {
+        "article": "Donald Trump",
+        "listed_as": "Donald Trump",
+        "days_listed": 11,
+        "first_listed": "2016-11-04",
+        "search": "Trump"
+      },
+      {
+        "article": "Hillary Clinton",
+        "listed_as": "Hillary Clinton",
+        "days_listed": 5,
+        "first_listed": "2016-11-06",
+        "search": "Hillary Clinton"
+      },
+      {
+        "article": "Todd Kohlhepp",
+        "listed_as": "Todd Kohlhepp",
+        "days_listed": 3,
+        "first_listed": "2016-11-03",
+        "search": "Kohlhepp"
+      }
+    ]
+  },
+  {
+    "date": "2017-04-06",
+    "kind": "event",
+    "matched_event": "2017-04-06",
+    "stories": [
+      {
+        "article": "Keith Kellogg",
+        "listed_as": "Keith Kellogg",
+        "days_listed": 2,
+        "first_listed": "2017-02-13",
+        "search": "Keith Kellogg"
+      },
+      {
+        "article": "Andrew Puzder",
+        "listed_as": "Andrew Puzder",
+        "days_listed": 2,
+        "first_listed": "2017-02-15",
+        "search": "Puzder"
+      },
+      {
+        "article": "Jerry Nadler",
+        "listed_as": "Jerrold Nadler",
+        "days_listed": 1,
+        "first_listed": "2017-02-09",
+        "search": "Nadler"
+      }
+    ]
+  },
+  {
+    "date": "2017-06-15",
+    "kind": "ordinary",
+    "matched_event": "2017-04-06",
+    "stories": [
+      {
+        "article": "Jon Ossoff",
+        "listed_as": "Jon Ossoff",
+        "days_listed": 4,
+        "first_listed": "2017-04-20",
+        "search": "Ossoff"
+      },
+      {
+        "article": "Karen Handel",
+        "listed_as": "Karen Handel",
+        "days_listed": 2,
+        "first_listed": "2017-04-20",
+        "search": "Handel"
+      },
+      {
+        "article": "Dismissal of James Comey",
+        "listed_as": "Dismissal of James Comey",
+        "days_listed": 2,
+        "first_listed": "2017-05-09",
+        "search": "Comey"
+      }
+    ]
+  },
+  {
+    "date": "2017-09-14",
+    "kind": "ordinary",
+    "matched_event": "2017-04-06",
+    "stories": [
+      {
+        "article": "Affordable Care Act",
+        "listed_as": "Affordable Care Act",
+        "days_listed": 3,
+        "first_listed": "2017-07-25",
+        "search": "Affordable Care Act"
+      },
+      {
+        "article": "Anthony Scaramucci",
+        "listed_as": "Anthony Scaramucci",
+        "days_listed": 2,
+        "first_listed": "2017-07-21",
+        "search": "Scaramucci"
+      },
+      {
+        "article": "John F. Kelly",
+        "listed_as": "John F. Kelly",
+        "days_listed": 2,
+        "first_listed": "2017-07-28",
+        "search": "John Kelly"
+      }
+    ]
+  },
+  {
+    "date": "2017-12-22",
+    "kind": "ordinary",
+    "matched_event": "2018-04-13",
+    "stories": [
+      {
+        "article": "Mueller special counsel investigation",
+        "listed_as": "Mueller special counsel investigation",
+        "days_listed": 2,
+        "first_listed": "2017-10-27",
+        "search": "Mueller"
+      },
+      {
+        "article": "Ralph Northam",
+        "listed_as": "Ralph Northam",
+        "days_listed": 2,
+        "first_listed": "2017-10-31",
+        "search": "Northam"
+      },
+      {
+        "article": "Temporary protected status",
+        "listed_as": "Temporary protected status",
+        "days_listed": 2,
+        "first_listed": "2017-11-06",
+        "search": "Temporary Protected Status"
+      }
+    ]
+  },
+  {
+    "date": "2018-04-13",
+    "kind": "event",
+    "matched_event": "2018-04-13",
+    "stories": [
+      {
+        "article": "Mueller special counsel investigation",
+        "listed_as": "Mueller special counsel investigation",
+        "days_listed": 4,
+        "first_listed": "2018-02-16",
+        "search": "Mueller"
+      },
+      {
+        "article": "Gary Cohn",
+        "listed_as": "Gary Cohn",
+        "days_listed": 2,
+        "first_listed": "2018-03-06",
+        "search": "Cohn"
+      },
+      {
+        "article": "Eric Greitens",
+        "listed_as": "Eric Greitens",
+        "days_listed": 1,
+        "first_listed": "2018-02-22",
+        "search": "Greitens"
+      }
+    ]
+  },
+  {
+    "date": "2018-09-07",
+    "kind": "ordinary",
+    "matched_event": "2018-04-13",
+    "stories": [
+      {
+        "article": "Mueller special counsel investigation",
+        "listed_as": "Mueller special counsel investigation",
+        "days_listed": 2,
+        "first_listed": "2018-07-13",
+        "search": "Mueller"
+      },
+      {
+        "article": "Murder of April Tinsley",
+        "listed_as": "Murder of April Tinsley",
+        "days_listed": 1,
+        "first_listed": "2018-07-15",
+        "search": "Tinsley"
+      },
+      {
+        "article": "Maria Butina",
+        "listed_as": "Maria Butina",
+        "days_listed": 1,
+        "first_listed": "2018-07-16",
+        "search": "Butina"
+      }
+    ]
+  },
+  {
+    "date": "2020-10-22",
+    "kind": "ordinary",
+    "matched_event": "2021-02-25",
+    "stories": [
+      {
+        "article": "George Floyd protests in Portland, Oregon",
+        "listed_as": "George Floyd protests in Portland, Oregon",
+        "days_listed": 4,
+        "first_listed": "2020-08-29",
+        "search": "George Floyd"
+      },
+      {
+        "article": "Killing of Daniel Prude",
+        "listed_as": "Killing of Daniel Prude",
+        "days_listed": 3,
+        "first_listed": "2020-09-03",
+        "search": "Daniel Prude"
+      },
+      {
+        "article": "Killing of Breonna Taylor",
+        "listed_as": "Killing of Breonna Taylor",
+        "days_listed": 2,
+        "first_listed": "2020-09-15",
+        "search": "Breonna Taylor"
+      }
+    ]
+  },
+  {
+    "date": "2021-02-25",
+    "kind": "event",
+    "matched_event": "2021-02-25",
+    "stories": [
+      {
+        "article": "January 6 United States Capitol attack",
+        "listed_as": "January 6 United States Capitol attack",
+        "days_listed": 17,
+        "first_listed": "2021-01-06",
+        "search": "January 6"
+      },
+      {
+        "article": "Jon Ossoff",
+        "listed_as": "Jon Ossoff",
+        "days_listed": 6,
+        "first_listed": "2020-12-31",
+        "search": "Ossoff"
+      },
+      {
+        "article": "Nancy Pelosi",
+        "listed_as": "Nancy Pelosi",
+        "days_listed": 6,
+        "first_listed": "2021-01-02",
+        "search": "Pelosi"
+      }
+    ]
+  },
+  {
+    "date": "2021-05-13",
+    "kind": "ordinary",
+    "matched_event": "2021-02-25",
+    "stories": [
+      {
+        "article": "Daunte Wright protests",
+        "listed_as": "Daunte Wright protests",
+        "days_listed": 3,
+        "first_listed": "2021-04-11",
+        "search": "Daunte Wright"
+      },
+      {
+        "article": "Gretchen Whitmer",
+        "listed_as": "Gretchen Whitmer",
+        "days_listed": 2,
+        "first_listed": "2021-03-29",
+        "search": "Whitmer"
+      },
+      {
+        "article": "Julia Letlow",
+        "listed_as": "Julia Letlow",
+        "days_listed": 1,
+        "first_listed": "2021-03-20",
+        "search": "Letlow"
+      }
+    ]
+  },
+  {
+    "date": "2022-04-26",
+    "kind": "ordinary",
+    "matched_event": "2022-08-23",
+    "stories": [
+      {
+        "article": "Aftermath of the January 6 United States Capitol attack",
+        "listed_as": "Aftermath of the January 6 United States Capitol attack",
+        "days_listed": 2,
+        "first_listed": "2022-03-08",
+        "search": "January 6"
+      },
+      {
+        "article": "Cain Velasquez",
+        "listed_as": "Cain Velasquez",
+        "days_listed": 1,
+        "first_listed": "2022-03-01",
+        "search": "Velasquez"
+      },
+      {
+        "article": "Emmett Till Antilynching Act",
+        "listed_as": "Emmett Till Antilynching Act",
+        "days_listed": 1,
+        "first_listed": "2022-03-07",
+        "search": "Emmett Till"
+      }
+    ]
+  },
+  {
+    "date": "2022-06-28",
+    "kind": "ordinary",
+    "matched_event": "2022-08-23",
+    "stories": [
+      {
+        "article": "Kevin Stitt",
+        "listed_as": "Kevin Stitt",
+        "days_listed": 2,
+        "first_listed": "2022-05-03",
+        "search": "Stitt"
+      },
+      {
+        "article": "Dobbs v. Jackson Women's Health Organization",
+        "listed_as": "Dobbs v. Jackson Women's Health Organization",
+        "days_listed": 1,
+        "first_listed": "2022-05-03",
+        "search": "Dobbs"
+      },
+      {
+        "article": "Uvalde school shooting",
+        "listed_as": "Robb Elementary School shooting",
+        "days_listed": 1,
+        "first_listed": "2022-05-24",
+        "search": "Robb Elementary"
+      }
+    ]
+  },
+  {
+    "date": "2022-08-23",
+    "kind": "event",
+    "matched_event": "2022-08-23",
+    "stories": [
+      {
+        "article": "R. Kelly",
+        "listed_as": "R. Kelly",
+        "days_listed": 1,
+        "first_listed": "2022-06-29",
+        "search": "R. Kelly"
+      },
+      {
+        "article": "Georgia Guidestones",
+        "listed_as": "Georgia Guidestones bombing",
+        "days_listed": 1,
+        "first_listed": "2022-07-06",
+        "search": "Guidestones"
+      },
+      {
+        "article": "Greg Abbott",
+        "listed_as": "Greg Abbott",
+        "days_listed": 1,
+        "first_listed": "2022-07-07",
+        "search": "Greg Abbott"
+      }
+    ]
+  },
+  {
+    "date": "2022-11-10",
+    "kind": "ordinary",
+    "matched_event": "2023-03-23",
+    "stories": [
+      {
+        "article": "Nury Martinez",
+        "listed_as": "Nury Martinez",
+        "days_listed": 2,
+        "first_listed": "2022-10-11",
+        "search": "Nury Martinez"
+      },
+      {
+        "article": "Donald Trump",
+        "listed_as": "Donald Trump",
+        "days_listed": 1,
+        "first_listed": "2022-09-21",
+        "search": "Trump"
+      },
+      {
+        "article": "Letitia James",
+        "listed_as": "Letitia James",
+        "days_listed": 1,
+        "first_listed": "2022-09-21",
+        "search": "Letitia James"
+      }
+    ]
+  },
+  {
+    "date": "2023-03-23",
+    "kind": "event",
+    "matched_event": "2023-03-23",
+    "stories": [
+      {
+        "article": "Killing of Tyre Nichols",
+        "listed_as": "Killing of Tyre Nichols",
+        "days_listed": 1,
+        "first_listed": "2023-01-27",
+        "search": "Tyre Nichols"
+      },
+      {
+        "article": "Majid Khan (detainee)",
+        "listed_as": "Majid Khan (detainee)",
+        "days_listed": 1,
+        "first_listed": "2023-02-02",
+        "search": "Majid Khan"
+      },
+      {
+        "article": "Nikki Haley",
+        "listed_as": "Nikki Haley",
+        "days_listed": 1,
+        "first_listed": "2023-02-14",
+        "search": "Haley"
+      }
+    ]
+  },
+  {
+    "date": "2023-07-13",
+    "kind": "ordinary",
+    "matched_event": "2023-03-23",
+    "stories": [
+      {
+        "article": "2023 Lafayette Square U-Haul crash",
+        "listed_as": "2023 Lafayette Square U-Haul crash",
+        "days_listed": 1,
+        "first_listed": "2023-05-22",
+        "search": "U-Haul"
+      },
+      {
+        "article": "Ron DeSantis",
+        "listed_as": "Ron DeSantis",
+        "days_listed": 1,
+        "first_listed": "2023-05-24",
+        "search": "DeSantis"
+      },
+      {
+        "article": "Aftermath of the January 6 United States Capitol attack",
+        "listed_as": "Aftermath of the January 6 United States Capitol attack",
+        "days_listed": 1,
+        "first_listed": "2023-05-25",
+        "search": "January 6"
+      }
+    ]
+  },
+  {
+    "date": "2024-11-16",
+    "kind": "ordinary",
+    "matched_event": "2025-03-15",
+    "stories": [
+      {
+        "article": "Donald Trump",
+        "listed_as": "Donald Trump",
+        "days_listed": 3,
+        "first_listed": "2024-09-24",
+        "search": "Trump"
+      },
+      {
+        "article": "Murder of Felicia Gayle",
+        "listed_as": "Murder of Felicia Gayle",
+        "days_listed": 1,
+        "first_listed": "2024-09-24",
+        "search": "Felicia Gayle"
+      },
+      {
+        "article": "Investigations into the Eric Adams administration",
+        "listed_as": "Criminal investigations into the Eric Adams administration",
+        "days_listed": 1,
+        "first_listed": "2024-09-25",
+        "search": "Eric Adams"
+      }
+    ]
+  },
+  {
+    "date": "2025-03-15",
+    "kind": "event",
+    "matched_event": "2025-03-15",
+    "stories": [
+      {
+        "article": "TikTok",
+        "listed_as": "TikTok",
+        "days_listed": 2,
+        "first_listed": "2025-01-18",
+        "search": "TikTok"
+      },
+      {
+        "article": "Aftermath of the January 6 United States Capitol attack",
+        "listed_as": "Aftermath of the January 6 United States Capitol attack",
+        "days_listed": 2,
+        "first_listed": "2025-01-20",
+        "search": "January 6"
+      },
+      {
+        "article": "Elon Musk",
+        "listed_as": "Elon Musk",
+        "days_listed": 2,
+        "first_listed": "2025-01-20",
+        "search": "Musk"
+      }
+    ]
+  },
+  {
+    "date": "2025-05-24",
+    "kind": "ordinary",
+    "matched_event": "2025-03-15",
+    "stories": [
+      {
+        "article": "Elon Musk",
+        "listed_as": "Elon Musk",
+        "days_listed": 2,
+        "first_listed": "2025-03-29",
+        "search": "Musk"
+      },
+      {
+        "article": "Deportation of Kilmar Abrego Garcia",
+        "listed_as": "Deportation of Kilmar Abrego Garcia",
+        "days_listed": 2,
+        "first_listed": "2025-04-04",
+        "search": "Abrego Garcia"
+      },
+      {
+        "article": "Cory Booker",
+        "listed_as": "Cory Booker",
+        "days_listed": 1,
+        "first_listed": "2025-04-01",
+        "search": "Booker"
+      }
+    ]
+  },
+  {
+    "date": "2025-11-01",
+    "kind": "ordinary",
+    "matched_event": "2026-01-03",
+    "stories": [
+      {
+        "article": "Assassination of Charlie Kirk",
+        "listed_as": "Assassination of Charlie Kirk",
+        "days_listed": 2,
+        "first_listed": "2025-09-10",
+        "search": "Charlie Kirk"
+      },
+      {
+        "article": "E. Jean Carroll",
+        "listed_as": "E. Jean Carroll",
+        "days_listed": 1,
+        "first_listed": "2025-09-08",
+        "search": "E. Jean Carroll"
+      },
+      {
+        "article": "Jeffrey Epstein",
+        "listed_as": "Jeffrey Epstein",
+        "days_listed": 1,
+        "first_listed": "2025-09-08",
+        "search": "Epstein"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-03",
+    "kind": "event",
+    "matched_event": "2026-01-03",
+    "stories": [
+      {
+        "article": "Epstein Files Transparency Act",
+        "listed_as": "Epstein Files Transparency Act",
+        "days_listed": 2,
+        "first_listed": "2025-11-19",
+        "search": "Epstein"
+      },
+      {
+        "article": "Greg Abbott",
+        "listed_as": "Greg Abbott",
+        "days_listed": 1,
+        "first_listed": "2025-11-18",
+        "search": "Greg Abbott"
+      },
+      {
+        "article": "Slender Man stabbing",
+        "listed_as": "Slender Man stabbing",
+        "days_listed": 1,
+        "first_listed": "2025-11-23",
+        "search": "Slender Man"
+      }
+    ]
+  },
+  {
+    "date": "2026-05-09",
+    "kind": "ordinary",
+    "matched_event": "2026-01-03",
+    "stories": [
+      {
+        "article": "Joe Kent",
+        "listed_as": "Joe Kent",
+        "days_listed": 1,
+        "first_listed": "2026-03-17",
+        "search": "Joe Kent"
+      },
+      {
+        "article": "Bill Cosby",
+        "listed_as": "Bill Cosby",
+        "days_listed": 1,
+        "first_listed": "2026-03-23",
+        "search": "Cosby"
+      },
+      {
+        "article": "K.G.M. v. Meta et al.",
+        "listed_as": "K.G.M. v. Meta et al.",
+        "days_listed": 1,
+        "first_listed": "2026-03-25",
+        "search": "Meta"
+      }
+    ]
+  }
+]

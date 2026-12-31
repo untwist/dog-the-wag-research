@@ -1,0 +1,415 @@
+{
+ "collection": {
+  "id": 34412234,
+  "name": "United States - National"
+ },
+ "outlets_in_collection": 246,
+ "no_media_type": 71,
+ "print_native": [
+  {
+   "id": 67771,
+   "name": "airforcetimes.com",
+   "label": "AirforceTimes"
+  },
+  {
+   "id": 17,
+   "name": "ajc.com",
+   "label": "ajc.com"
+  },
+  {
+   "id": 70420,
+   "name": "armytimes.com",
+   "label": "ArmyTimes"
+  },
+  {
+   "id": 34,
+   "name": "baltimoresun.com",
+   "label": "Baltimore Sun"
+  },
+  {
+   "id": 136431,
+   "name": "berkshireeagle.com",
+   "label": "berkshireeagle.com"
+  },
+  {
+   "id": 19194,
+   "name": "billboard.com",
+   "label": "Billboard"
+  },
+  {
+   "id": 57,
+   "name": "buffalonews.com",
+   "label": "The Buffalo News"
+  },
+  {
+   "id": 5982,
+   "name": "businessweek.com",
+   "label": "businessweek.com"
+  },
+  {
+   "id": 9,
+   "name": "chicagotribune.com",
+   "label": "chicagotribune.com"
+  },
+  {
+   "id": 10,
+   "name": "chron.com",
+   "label": "chron.com"
+  },
+  {
+   "id": 104377,
+   "name": "contactomagazine.com",
+   "label": "Contacto"
+  },
+  {
+   "id": 59,
+   "name": "courant.com",
+   "label": "Hartford Courant"
+  },
+  {
+   "id": 3,
+   "name": "csmonitor.com",
+   "label": "csmonitor.com"
+  },
+  {
+   "id": 12,
+   "name": "dallasnews.com",
+   "label": "Dallas Morning News"
+  },
+  {
+   "id": 31,
+   "name": "denverpost.com",
+   "label": "The Denver Post"
+  },
+  {
+   "id": 41,
+   "name": "dispatch.com",
+   "label": "Columbus Dispatch"
+  },
+  {
+   "id": 62552,
+   "name": "elnuevodia.com",
+   "label": "elnuevodia.com"
+  },
+  {
+   "id": 72605,
+   "name": "ew.com",
+   "label": "Entertainment Weekly"
+  },
+  {
+   "id": 1104,
+   "name": "forbes.com",
+   "label": "Forbes"
+  },
+  {
+   "id": 1105,
+   "name": "fortune.com",
+   "label": "fortune.com"
+  },
+  {
+   "id": 20262,
+   "name": "freep.com",
+   "label": "freep.com"
+  },
+  {
+   "id": 26140,
+   "name": "gazettenet.com",
+   "label": "gazettenet.com"
+  },
+  {
+   "id": 1113,
+   "name": "harpers.org",
+   "label": "Harper's Magazine"
+  },
+  {
+   "id": 18496,
+   "name": "hollywoodreporter.com",
+   "label": "Hollywood Reporter"
+  },
+  {
+   "id": 413473,
+   "name": "hollywoodweeklymagazine.com",
+   "label": "hollywoodweekly"
+  },
+  {
+   "id": 244743,
+   "name": "indiancountrytoday.com",
+   "label": "Indian Country Today"
+  },
+  {
+   "id": 27011,
+   "name": "investors.com",
+   "label": "Investors"
+  },
+  {
+   "id": 36,
+   "name": "jsonline.com",
+   "label": "Milwaukee Journal Sentinel"
+  },
+  {
+   "id": 30,
+   "name": "kansascity.com",
+   "label": "Kansas City Star"
+  },
+  {
+   "id": 6,
+   "name": "latimes.com",
+   "label": "latimes.com"
+  },
+  {
+   "id": 79587,
+   "name": "marinetimes.com",
+   "label": "marinetimes.com"
+  },
+  {
+   "id": 35,
+   "name": "mercurynews.com",
+   "label": "San Jose Mercury News"
+  },
+  {
+   "id": 28,
+   "name": "miamiherald.com",
+   "label": "miamiherald.com"
+  },
+  {
+   "id": 1112,
+   "name": "motherjones.com",
+   "label": "Mother Jones"
+  },
+  {
+   "id": 367446,
+   "name": "nationalenquirer.com",
+   "label": "nationalenquirer.com"
+  },
+  {
+   "id": 1117,
+   "name": "nationalreview.com",
+   "label": "National Review"
+  },
+  {
+   "id": 70638,
+   "name": "navytimes.com",
+   "label": "NavyTimes"
+  },
+  {
+   "id": 23290,
+   "name": "ncregister.com",
+   "label": "National Catholic Register"
+  },
+  {
+   "id": 13,
+   "name": "newsday.com",
+   "label": "Newsday"
+  },
+  {
+   "id": 1101,
+   "name": "newyorker.com",
+   "label": "newyorker.com"
+  },
+  {
+   "id": 77578,
+   "name": "nhgazette.com",
+   "label": "nhgazette.com"
+  },
+  {
+   "id": 74242,
+   "name": "norwichbulletin.com",
+   "label": "norwichbulletin.com"
+  },
+  {
+   "id": 7,
+   "name": "nypost.com",
+   "label": "nypost.com"
+  },
+  {
+   "id": 1,
+   "name": "nytimes.com",
+   "label": "New York Times"
+  },
+  {
+   "id": 25,
+   "name": "ocregister.com",
+   "label": "Orange County Register"
+  },
+  {
+   "id": 54,
+   "name": "omaha.com",
+   "label": "Omaha World-Herald"
+  },
+  {
+   "id": 38,
+   "name": "orlandosentinel.com",
+   "label": "Orlando Sentinel"
+  },
+  {
+   "id": 33514,
+   "name": "parade.com",
+   "label": "Parade"
+  },
+  {
+   "id": 79209,
+   "name": "pilotonline.com",
+   "label": "pilotonline.com"
+  },
+  {
+   "id": 300477,
+   "name": "polamjournal.com",
+   "label": "Polish American Journal"
+  },
+  {
+   "id": 45,
+   "name": "post-gazette.com",
+   "label": "Pittsburgh Post-Gazette"
+  },
+  {
+   "id": 28248,
+   "name": "pressrepublican.com",
+   "label": "Press-Republican"
+  },
+  {
+   "id": 24747,
+   "name": "radaronline.com",
+   "label": "radaronline.com"
+  },
+  {
+   "id": 113747,
+   "name": "recorder.com",
+   "label": "recorder.com"
+  },
+  {
+   "id": 143374,
+   "name": "redherring.com",
+   "label": "Red Herring"
+  },
+  {
+   "id": 19854,
+   "name": "rollcall.com",
+   "label": "rollcall.com"
+  },
+  {
+   "id": 5521,
+   "name": "rollingstone.com",
+   "label": "Rolling Stone"
+  },
+  {
+   "id": 26310,
+   "name": "rutlandherald.com",
+   "label": "rutlandherald.com"
+  },
+  {
+   "id": 26,
+   "name": "sacbee.com",
+   "label": "Sac Bee"
+  },
+  {
+   "id": 268225,
+   "name": "sandiegouniontribune.com",
+   "label": "sandiegouniontribune.com"
+  },
+  {
+   "id": 24940,
+   "name": "seattletimes.com",
+   "label": "seattletimes.com"
+  },
+  {
+   "id": 48639,
+   "name": "sentinelsource.com",
+   "label": "sentinelsource.com"
+  },
+  {
+   "id": 21919,
+   "name": "spectator.org",
+   "label": "American Spectator"
+  },
+  {
+   "id": 39573,
+   "name": "staradvertiser.com",
+   "label": "HonululuAdvertiser"
+  },
+  {
+   "id": 19,
+   "name": "startribune.com",
+   "label": "startribune.com"
+  },
+  {
+   "id": 27,
+   "name": "stltoday.com",
+   "label": "St. Louis Post Dispatch"
+  },
+  {
+   "id": 21270,
+   "name": "stripes.com",
+   "label": "Stars and Stripes"
+  },
+  {
+   "id": 39,
+   "name": "sun-sentinel.com",
+   "label": "sun-sentinel.com"
+  },
+  {
+   "id": 22,
+   "name": "tampabay.com",
+   "label": "Tampa Bay Times"
+  },
+  {
+   "id": 1110,
+   "name": "theatlantic.com",
+   "label": "theatlantic.com"
+  },
+  {
+   "id": 300560,
+   "name": "theguardian.com",
+   "label": "theguardian.com"
+  },
+  {
+   "id": 21542,
+   "name": "theweek.com",
+   "label": "The Week"
+  },
+  {
+   "id": 401,
+   "name": "tnr.com",
+   "label": "The New Replublic"
+  },
+  {
+   "id": 52,
+   "name": "twincities.com",
+   "label": "St.Paul Pioneer-Press"
+  },
+  {
+   "id": 4,
+   "name": "usatoday.com",
+   "label": "USA Today"
+  },
+  {
+   "id": 24757,
+   "name": "usmagazine.com",
+   "label": "US Weekly"
+  },
+  {
+   "id": 1100,
+   "name": "usnews.com",
+   "label": "usnews.com"
+  },
+  {
+   "id": 20982,
+   "name": "vanityfair.com",
+   "label": "Vanity Fair"
+  },
+  {
+   "id": 19076,
+   "name": "variety.com",
+   "label": "variety.com"
+  },
+  {
+   "id": 2,
+   "name": "washingtonpost.com",
+   "label": "washingtonpost.com"
+  },
+  {
+   "id": 18658,
+   "name": "weeklystandard.com",
+   "label": "weeklystandard.com"
+  }
+ ]
+}

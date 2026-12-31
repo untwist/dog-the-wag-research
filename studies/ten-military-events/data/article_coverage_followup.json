@@ -1,0 +1,384 @@
+{
+ "verdict": {
+  "use_articles": true,
+  "events_usable": [
+   "2011-03-19",
+   "2014-08-08",
+   "2017-04-06",
+   "2021-02-25",
+   "2022-08-23",
+   "2023-03-23",
+   "2025-03-15",
+   "2026-01-03"
+  ],
+  "events_needed": 8,
+  "searches_full_text": true
+ },
+ "dates": {
+  "2010-10-30": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 48,
+   "low_days": [],
+   "before": 73750,
+   "after": 78108,
+   "change": 0.0591,
+   "excused_holidays": [
+    "2010-11-25"
+   ]
+  },
+  "2011-03-19": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 52,
+   "low_days": [],
+   "before": 145945,
+   "after": 159246,
+   "change": 0.0911,
+   "excused_holidays": []
+  },
+  "2011-07-23": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 47,
+   "low_days": [],
+   "before": 131966,
+   "after": 130586,
+   "change": -0.0105,
+   "excused_holidays": []
+  },
+  "2014-03-14": {
+   "usable": false,
+   "reasons": [
+    "1 days with less than half the usual total"
+   ],
+   "outlets": 56,
+   "low_days": [
+    "2014-03-14"
+   ],
+   "before": 210479,
+   "after": 211698,
+   "change": 0.0058,
+   "excused_holidays": []
+  },
+  "2014-08-08": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 59,
+   "low_days": [],
+   "before": 187296,
+   "after": 182544,
+   "change": -0.0254,
+   "excused_holidays": []
+  },
+  "2014-12-12": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 57,
+   "low_days": [],
+   "before": 149843,
+   "after": 135161,
+   "change": -0.098,
+   "excused_holidays": [
+    "2014-12-25"
+   ]
+  },
+  "2016-05-25": {
+   "usable": false,
+   "reasons": [
+    "2 days with less than half the usual total"
+   ],
+   "outlets": 61,
+   "low_days": [
+    "2016-05-13",
+    "2016-05-14"
+   ],
+   "before": 238021,
+   "after": 181462,
+   "change": -0.2376,
+   "excused_holidays": []
+  },
+  "2016-10-12": {
+   "usable": false,
+   "reasons": [
+    "1 days with less than half the usual total",
+    "the total changed by more than 25%"
+   ],
+   "outlets": 64,
+   "low_days": [
+    "2016-10-15"
+   ],
+   "before": 182590,
+   "after": 125027,
+   "change": -0.3153,
+   "excused_holidays": []
+  },
+  "2016-12-21": {
+   "usable": false,
+   "reasons": [
+    "the total changed by more than 25%"
+   ],
+   "outlets": 65,
+   "low_days": [],
+   "before": 118140,
+   "after": 161374,
+   "change": 0.366,
+   "excused_holidays": []
+  },
+  "2017-04-06": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 65,
+   "low_days": [],
+   "before": 227687,
+   "after": 221199,
+   "change": -0.0285,
+   "excused_holidays": []
+  },
+  "2017-06-15": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 67,
+   "low_days": [],
+   "before": 221246,
+   "after": 213416,
+   "change": -0.0354,
+   "excused_holidays": []
+  },
+  "2017-09-14": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 66,
+   "low_days": [],
+   "before": 159970,
+   "after": 177077,
+   "change": 0.1069,
+   "excused_holidays": []
+  },
+  "2017-12-22": {
+   "usable": false,
+   "reasons": [
+    "3 days with less than half the usual total"
+   ],
+   "outlets": 69,
+   "low_days": [
+    "2017-11-24",
+    "2017-11-27",
+    "2017-12-24"
+   ],
+   "before": 225422,
+   "after": 205172,
+   "change": -0.0898,
+   "excused_holidays": [
+    "2017-12-25"
+   ]
+  },
+  "2018-04-13": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 69,
+   "low_days": [],
+   "before": 202041,
+   "after": 166206,
+   "change": -0.1774,
+   "excused_holidays": []
+  },
+  "2018-09-07": {
+   "usable": false,
+   "reasons": [
+    "18 days with less than half the usual total",
+    "the total changed by more than 25%"
+   ],
+   "outlets": 64,
+   "low_days": [
+    "2018-09-09",
+    "2018-09-10",
+    "2018-09-11",
+    "2018-09-12",
+    "2018-09-13",
+    "2018-09-14",
+    "2018-09-15",
+    "2018-09-16",
+    "2018-09-17",
+    "2018-09-18",
+    "2018-09-19",
+    "2018-09-20",
+    "2018-09-21",
+    "2018-09-24",
+    "2018-09-25",
+    "2018-09-26",
+    "2018-09-27",
+    "2018-09-28"
+   ],
+   "before": 201077,
+   "after": 89932,
+   "change": -0.5527,
+   "excused_holidays": []
+  },
+  "2020-10-22": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 65,
+   "low_days": [],
+   "before": 121085,
+   "after": 119329,
+   "change": -0.0145,
+   "excused_holidays": []
+  },
+  "2021-02-25": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 65,
+   "low_days": [],
+   "before": 106022,
+   "after": 110434,
+   "change": 0.0416,
+   "excused_holidays": []
+  },
+  "2021-05-13": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 62,
+   "low_days": [],
+   "before": 102872,
+   "after": 101044,
+   "change": -0.0178,
+   "excused_holidays": []
+  },
+  "2022-04-26": {
+   "usable": false,
+   "reasons": [
+    "9 days with less than half the usual total"
+   ],
+   "outlets": 54,
+   "low_days": [
+    "2022-04-14",
+    "2022-04-15",
+    "2022-04-29",
+    "2022-04-30",
+    "2022-05-01",
+    "2022-05-02",
+    "2022-05-03",
+    "2022-05-04",
+    "2022-05-05"
+   ],
+   "before": 75839,
+   "after": 73881,
+   "change": -0.0258,
+   "excused_holidays": []
+  },
+  "2022-06-28": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 52,
+   "low_days": [],
+   "before": 93702,
+   "after": 88050,
+   "change": -0.0603,
+   "excused_holidays": []
+  },
+  "2022-08-23": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 55,
+   "low_days": [],
+   "before": 90072,
+   "after": 94641,
+   "change": 0.0507,
+   "excused_holidays": []
+  },
+  "2022-11-10": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 54,
+   "low_days": [],
+   "before": 106468,
+   "after": 103663,
+   "change": -0.0263,
+   "excused_holidays": []
+  },
+  "2023-03-23": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 50,
+   "low_days": [],
+   "before": 103684,
+   "after": 99467,
+   "change": -0.0407,
+   "excused_holidays": []
+  },
+  "2023-07-13": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 52,
+   "low_days": [],
+   "before": 96992,
+   "after": 98783,
+   "change": 0.0185,
+   "excused_holidays": []
+  },
+  "2024-11-16": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 58,
+   "low_days": [],
+   "before": 103351,
+   "after": 97735,
+   "change": -0.0543,
+   "excused_holidays": []
+  },
+  "2025-03-15": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 58,
+   "low_days": [],
+   "before": 108996,
+   "after": 119893,
+   "change": 0.1,
+   "excused_holidays": []
+  },
+  "2025-05-24": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 60,
+   "low_days": [],
+   "before": 120606,
+   "after": 111730,
+   "change": -0.0736,
+   "excused_holidays": []
+  },
+  "2025-11-01": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 57,
+   "low_days": [],
+   "before": 107646,
+   "after": 106111,
+   "change": -0.0143,
+   "excused_holidays": []
+  },
+  "2026-01-03": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 56,
+   "low_days": [],
+   "before": 82489,
+   "after": 93725,
+   "change": 0.1362,
+   "excused_holidays": [
+    "2025-12-25",
+    "2026-01-01"
+   ]
+  },
+  "2026-05-09": {
+   "usable": true,
+   "reasons": [],
+   "outlets": 64,
+   "low_days": [],
+   "before": 126719,
+   "after": 125041,
+   "change": -0.0132,
+   "excused_holidays": []
+  }
+ }
+}

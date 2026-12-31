@@ -1,0 +1,1244 @@
+[
+  {
+    "date": "2010-10-30",
+    "kind": "ordinary",
+    "matched_event": "2011-03-19",
+    "stories": [
+      {
+        "story": "Florida pastor's plan to burn Qurans on September 11 and the reaction",
+        "article": "Dove World Outreach Center Quran-burning controversy",
+        "days_listed": 3,
+        "listed_on": [
+          "2010-09-07",
+          "2010-09-11",
+          "2010-09-15"
+        ],
+        "search": "Terry Jones",
+        "risk": "The Monty Python actor and others named Terry Jones"
+      },
+      {
+        "story": "Court rulings against the military's don't ask, don't tell law",
+        "article": "Don't ask, don't tell",
+        "days_listed": 2,
+        "listed_on": [
+          "2010-09-09",
+          "2010-09-24"
+        ],
+        "search": "don't ask, don't tell",
+        "risk": ""
+      },
+      {
+        "story": "Execution of Teresa Lewis in Virginia",
+        "article": "Teresa Lewis",
+        "days_listed": 2,
+        "listed_on": [
+          "2010-09-17",
+          "2010-09-23"
+        ],
+        "search": "Teresa Lewis",
+        "risk": "Little; executed before the measured weeks"
+      }
+    ]
+  },
+  {
+    "date": "2011-03-19",
+    "kind": "event",
+    "matched_event": "2011-03-19",
+    "stories": [
+      {
+        "story": "Bradley Manning's detention over the leak to WikiLeaks",
+        "article": "Chelsea Manning",
+        "days_listed": 3,
+        "listed_on": [
+          "2011-01-24",
+          "2011-02-01",
+          "2011-02-14"
+        ],
+        "search": "Bradley Manning",
+        "risk": ""
+      },
+      {
+        "story": "Legal and political fight over the 2010 health care law",
+        "article": "Affordable Care Act",
+        "days_listed": 3,
+        "listed_on": [
+          "2011-01-31",
+          "2011-02-02",
+          "2011-02-17"
+        ],
+        "search": "health care law",
+        "risk": "Occasionally state health laws"
+      },
+      {
+        "story": "Extension of the Patriot Act",
+        "article": "Patriot Act",
+        "days_listed": 2,
+        "listed_on": [
+          "2011-02-08",
+          "2011-02-14"
+        ],
+        "search": "Patriot Act",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2011-07-23",
+    "kind": "ordinary",
+    "matched_event": "2011-03-19",
+    "stories": [
+      {
+        "story": "2012 Republican presidential primary",
+        "article": "2012 Republican Party presidential primaries",
+        "days_listed": 2,
+        "listed_on": [
+          "2011-06-02",
+          "2011-06-13"
+        ],
+        "search": "Romney",
+        "risk": ""
+      },
+      {
+        "story": "Anthony Weiner's lewd photos and resignation",
+        "article": "Anthony Weiner",
+        "days_listed": 2,
+        "listed_on": [
+          "2011-06-06",
+          "2011-06-16"
+        ],
+        "search": "Weiner",
+        "risk": ""
+      },
+      {
+        "story": "Sentencing of the Garridos for kidnapping Jaycee Dugard",
+        "article": "Kidnapping of Jaycee Dugard",
+        "days_listed": 1,
+        "listed_on": [
+          "2011-06-02"
+        ],
+        "search": "Dugard",
+        "risk": "Her July 2011 memoir and interviews, which are about the same case"
+      }
+    ]
+  },
+  {
+    "date": "2014-03-14",
+    "kind": "ordinary",
+    "matched_event": "2014-08-08",
+    "stories": [
+      {
+        "story": "Bridgegate: the Fort Lee lane closures and Chris Christie",
+        "article": "Fort Lee lane closure scandal",
+        "days_listed": 2,
+        "listed_on": [
+          "2014-01-20",
+          "2014-02-01"
+        ],
+        "search": "Bridgegate",
+        "risk": ""
+      },
+      {
+        "story": "Prolonged execution of Dennis McGuire in Ohio",
+        "article": "Capital punishment in the United States",
+        "days_listed": 1,
+        "listed_on": [
+          "2014-01-17"
+        ],
+        "search": "Dennis McGuire",
+        "risk": "Other people of that name"
+      },
+      {
+        "story": "Corruption indictment of Bob McDonnell and his wife",
+        "article": "Bob McDonnell",
+        "days_listed": 1,
+        "listed_on": [
+          "2014-01-21"
+        ],
+        "search": "McDonnell",
+        "risk": "McDonnell Douglas aircraft"
+      }
+    ]
+  },
+  {
+    "date": "2014-08-08",
+    "kind": "event",
+    "matched_event": "2014-08-08",
+    "stories": [
+      {
+        "story": "U.S. indictment of the hacker Guccifer",
+        "article": "Guccifer",
+        "days_listed": 1,
+        "listed_on": [
+          "2014-06-13"
+        ],
+        "search": "Guccifer",
+        "risk": ""
+      },
+      {
+        "story": "Cancellation of the Washington Redskins trademarks",
+        "article": "Washington Redskins name controversy",
+        "days_listed": 1,
+        "listed_on": [
+          "2014-06-18"
+        ],
+        "search": "Redskins name",
+        "risk": "The wider dispute over the team's name. 'Redskins' alone would pick up football"
+      },
+      {
+        "story": "Supreme Court ruling limiting software patents",
+        "article": "Alice Corp. v. CLS Bank International",
+        "days_listed": 1,
+        "listed_on": [
+          "2014-06-19"
+        ],
+        "search": "Alice Corp",
+        "risk": "May be said rarely"
+      }
+    ]
+  },
+  {
+    "date": "2014-12-12",
+    "kind": "ordinary",
+    "matched_event": "2014-08-08",
+    "stories": [
+      {
+        "story": "Marysville Pilchuck High School shooting",
+        "article": "2014 Marysville Pilchuck High School shooting",
+        "days_listed": 2,
+        "listed_on": [
+          "2014-10-24",
+          "2014-11-07"
+        ],
+        "search": "Marysville",
+        "risk": "Towns called Marysville in other states"
+      },
+      {
+        "story": "Killing of two sheriff's deputies in the Sacramento area",
+        "article": "Luis Bracamontes",
+        "days_listed": 1,
+        "listed_on": [
+          "2014-10-24"
+        ],
+        "search": "Bracamontes",
+        "risk": "May miss early reports that gave his name as Marquez"
+      },
+      {
+        "story": "Capture of Eric Frein",
+        "article": "Eric Frein",
+        "days_listed": 1,
+        "listed_on": [
+          "2014-10-30"
+        ],
+        "search": "Frein",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2016-05-25",
+    "kind": "ordinary",
+    "matched_event": "2016-10-12",
+    "stories": [
+      {
+        "story": "2016 presidential election",
+        "article": "2016 United States presidential election",
+        "days_listed": 13,
+        "listed_on": [
+          "2016-03-30",
+          "2016-03-31",
+          "2016-04-02",
+          "2016-04-05",
+          "2016-04-07",
+          "2016-04-08",
+          "2016-04-09",
+          "2016-04-12",
+          "2016-04-15",
+          "2016-04-17",
+          "2016-04-19",
+          "2016-04-25",
+          "2016-04-26"
+        ],
+        "search": "Trump",
+        "risk": "His business and other news"
+      },
+      {
+        "story": "North Carolina's House Bill 2",
+        "article": "Public Facilities Privacy & Security Act",
+        "days_listed": 3,
+        "listed_on": [
+          "2016-04-08",
+          "2016-04-12",
+          "2016-04-19"
+        ],
+        "search": "bathroom bill",
+        "risk": "Similar bills in other states and the federal school guidance"
+      },
+      {
+        "story": "Flint water crisis",
+        "article": "Flint water crisis",
+        "days_listed": 2,
+        "listed_on": [
+          "2016-04-19",
+          "2016-04-20"
+        ],
+        "search": "Flint",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2016-10-12",
+    "kind": "event",
+    "matched_event": "2016-10-12",
+    "stories": [
+      {
+        "story": "2016 presidential election",
+        "article": "2016 United States presidential election",
+        "days_listed": 4,
+        "listed_on": [
+          "2016-08-19",
+          "2016-09-04",
+          "2016-09-05",
+          "2016-09-11"
+        ],
+        "search": "Gary Johnson",
+        "risk": "Other people named Gary Johnson"
+      },
+      {
+        "story": "Chris Brown's arrest for assault",
+        "article": "Chris Brown",
+        "days_listed": 2,
+        "listed_on": [
+          "2016-08-30",
+          "2016-08-31"
+        ],
+        "search": "Chris Brown",
+        "risk": "His music, celebrity news and other people named Chris Brown"
+      },
+      {
+        "story": "Sentencing of Darren Sharper for rape",
+        "article": "Darren Sharper",
+        "days_listed": 1,
+        "listed_on": [
+          "2016-08-18"
+        ],
+        "search": "Darren Sharper",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2016-12-21",
+    "kind": "ordinary",
+    "matched_event": "2016-10-12",
+    "stories": [
+      {
+        "story": "Trump's presidential transition",
+        "article": "First presidential transition of Donald Trump",
+        "days_listed": 6,
+        "listed_on": [
+          "2016-11-10",
+          "2016-11-13",
+          "2016-11-14",
+          "2016-11-15",
+          "2016-11-18",
+          "2016-11-21"
+        ],
+        "search": "transition team",
+        "risk": "Other transitions, such as governors'"
+      },
+      {
+        "story": "Protests against Trump's election",
+        "article": "Protests against Donald Trump",
+        "days_listed": 5,
+        "listed_on": [
+          "2016-11-09",
+          "2016-11-10",
+          "2016-11-11",
+          "2016-11-12",
+          "2016-11-13"
+        ],
+        "search": "anti-Trump protests",
+        "risk": "Protests over his inauguration"
+      },
+      {
+        "story": "Clinton email investigation",
+        "article": "Hillary Clinton email controversy",
+        "days_listed": 3,
+        "listed_on": [
+          "2016-10-28",
+          "2016-11-06",
+          "2016-11-22"
+        ],
+        "search": "email server",
+        "risk": "Hacked Democratic Party servers and emails"
+      }
+    ]
+  },
+  {
+    "date": "2017-04-06",
+    "kind": "event",
+    "matched_event": "2017-04-06",
+    "stories": [
+      {
+        "story": "Trump's travel ban and the court challenges to it",
+        "article": "Executive Order 13769",
+        "days_listed": 4,
+        "listed_on": [
+          "2017-02-09",
+          "2017-02-10",
+          "2017-02-16",
+          "2017-03-06"
+        ],
+        "search": "travel ban",
+        "risk": "The March ban on laptops on some flights; travel bans by other countries"
+      },
+      {
+        "story": "Michael Flynn's resignation as national security adviser, and his replacement",
+        "article": "Michael Flynn",
+        "days_listed": 2,
+        "listed_on": [
+          "2017-02-13",
+          "2017-02-20"
+        ],
+        "search": "Flynn",
+        "risk": "Other people named Flynn"
+      },
+      {
+        "story": "Trump's choice for labor secretary: Puzder withdraws, Acosta is named",
+        "article": "Andrew Puzder",
+        "days_listed": 2,
+        "listed_on": [
+          "2017-02-15",
+          "2017-02-16"
+        ],
+        "search": "Alexander Acosta",
+        "risk": "His later work as labor secretary. Full name because of the CNN reporter Jim Acosta"
+      }
+    ]
+  },
+  {
+    "date": "2017-06-15",
+    "kind": "ordinary",
+    "matched_event": "2017-04-06",
+    "stories": [
+      {
+        "story": "Georgia 6th district special election (Ossoff v. Handel)",
+        "article": "2017 Georgia's 6th congressional district special election",
+        "days_listed": 4,
+        "listed_on": [
+          "2017-04-20",
+          "2017-04-28",
+          "2017-05-04",
+          "2017-05-09"
+        ],
+        "search": "Ossoff",
+        "risk": ""
+      },
+      {
+        "story": "Arkansas's run of executions before its lethal drug expired",
+        "article": "List of people executed in the United States in 2017",
+        "days_listed": 3,
+        "listed_on": [
+          "2017-04-20",
+          "2017-04-24",
+          "2017-04-27"
+        ],
+        "search": "Arkansas executions",
+        "risk": "may miss wording such as 'executions in Arkansas'; few mentions likely by the measured weeks"
+      },
+      {
+        "story": "Investigations of Russian interference in the 2016 election",
+        "article": "Russian interference in the 2016 United States elections",
+        "days_listed": 3,
+        "listed_on": [
+          "2017-05-08",
+          "2017-05-10",
+          "2017-05-17"
+        ],
+        "search": "Mueller",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2017-09-14",
+    "kind": "ordinary",
+    "matched_event": "2017-04-06",
+    "stories": [
+      {
+        "story": "Senate effort to repeal Obamacare",
+        "article": "Efforts to repeal the Affordable Care Act",
+        "days_listed": 3,
+        "listed_on": [
+          "2017-07-25",
+          "2017-07-26",
+          "2017-07-28"
+        ],
+        "search": "Obamacare",
+        "risk": "ordinary coverage of insurance markets and enrollment"
+      },
+      {
+        "story": "Scaramucci's appointment and firing as communications director",
+        "article": "Anthony Scaramucci",
+        "days_listed": 2,
+        "listed_on": [
+          "2017-07-21",
+          "2017-07-31"
+        ],
+        "search": "Scaramucci",
+        "risk": "his later TV appearances"
+      },
+      {
+        "story": "Ban on transgender people serving in the military",
+        "article": "Sexual orientation and gender identity in the United States military",
+        "days_listed": 2,
+        "listed_on": [
+          "2017-07-26",
+          "2017-08-09"
+        ],
+        "search": "transgender ban",
+        "risk": "may miss 'ban on transgender troops'; could pick up bathroom bills"
+      }
+    ]
+  },
+  {
+    "date": "2017-12-22",
+    "kind": "ordinary",
+    "matched_event": "2018-04-13",
+    "stories": [
+      {
+        "story": "Investigations of Russian interference in the 2016 election",
+        "article": "Mueller special counsel investigation",
+        "days_listed": 3,
+        "listed_on": [
+          "2017-10-27",
+          "2017-10-30",
+          "2017-10-31"
+        ],
+        "search": "Mueller",
+        "risk": ""
+      },
+      {
+        "story": "Virginia governor's election",
+        "article": "2017 Virginia gubernatorial election",
+        "days_listed": 2,
+        "listed_on": [
+          "2017-10-31",
+          "2017-11-07"
+        ],
+        "search": "Northam",
+        "risk": "his work as governor-elect"
+      },
+      {
+        "story": "Sutherland Springs church shooting",
+        "article": "Sutherland Springs church shooting",
+        "days_listed": 2,
+        "listed_on": [
+          "2017-11-05",
+          "2017-11-06"
+        ],
+        "search": "Sutherland Springs",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2018-04-13",
+    "kind": "event",
+    "matched_event": "2018-04-13",
+    "stories": [
+      {
+        "story": "Investigations of Russian interference in the 2016 election",
+        "article": "Mueller special counsel investigation",
+        "days_listed": 6,
+        "listed_on": [
+          "2018-02-16",
+          "2018-02-20",
+          "2018-02-22",
+          "2018-02-23",
+          "2018-03-01",
+          "2018-03-12"
+        ],
+        "search": "Mueller",
+        "risk": ""
+      },
+      {
+        "story": "Parkland school shooting and its aftermath",
+        "article": "Parkland high school shooting",
+        "days_listed": 6,
+        "listed_on": [
+          "2018-02-20",
+          "2018-02-21",
+          "2018-02-24",
+          "2018-03-03",
+          "2018-03-07",
+          "2018-03-10"
+        ],
+        "search": "Parkland",
+        "risk": ""
+      },
+      {
+        "story": "Federal ban on bump stocks",
+        "article": "Bump stock",
+        "days_listed": 2,
+        "listed_on": [
+          "2018-02-20",
+          "2018-03-10"
+        ],
+        "search": "bump stocks",
+        "risk": "may pick up state bans and the Parkland gun debate"
+      }
+    ]
+  },
+  {
+    "date": "2018-09-07",
+    "kind": "ordinary",
+    "matched_event": "2018-04-13",
+    "stories": [
+      {
+        "story": "Investigations of Russian interference in the 2016 election, with Manafort's trial",
+        "article": "Mueller special counsel investigation",
+        "days_listed": 2,
+        "listed_on": [
+          "2018-07-13",
+          "2018-07-31"
+        ],
+        "search": "Mueller",
+        "risk": ""
+      },
+      {
+        "story": "Arrest in the 1988 murder of April Tinsley",
+        "article": "Murder of April Tinsley",
+        "days_listed": 1,
+        "listed_on": [
+          "2018-07-15"
+        ],
+        "search": "April Tinsley",
+        "risk": "few mentions likely"
+      },
+      {
+        "story": "Maria Butina charged as a Russian agent",
+        "article": "Maria Butina",
+        "days_listed": 1,
+        "listed_on": [
+          "2018-07-16"
+        ],
+        "search": "Butina",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2020-10-22",
+    "kind": "ordinary",
+    "matched_event": "2021-02-25",
+    "stories": [
+      {
+        "story": "Portland protests, with the Danielson and Reinoehl killings",
+        "article": "George Floyd protests in Portland, Oregon",
+        "days_listed": 5,
+        "listed_on": [
+          "2020-08-29",
+          "2020-09-03",
+          "2020-09-04",
+          "2020-09-06",
+          "2020-09-09"
+        ],
+        "search": "Portland",
+        "risk": "large city: local news, sports, weather and Portland, Maine"
+      },
+      {
+        "story": "Killing of Daniel Prude and the Rochester protests",
+        "article": "Killing of Daniel Prude",
+        "days_listed": 3,
+        "listed_on": [
+          "2020-09-03",
+          "2020-09-04",
+          "2020-09-05"
+        ],
+        "search": "Daniel Prude",
+        "risk": ""
+      },
+      {
+        "story": "Allegations of hysterectomies at a Georgia immigration jail",
+        "article": "Immigration detention in the United States",
+        "days_listed": 2,
+        "listed_on": [
+          "2020-09-15",
+          "2020-09-19"
+        ],
+        "search": "hysterectomies",
+        "risk": "general medical coverage"
+      }
+    ]
+  },
+  {
+    "date": "2021-02-25",
+    "kind": "event",
+    "matched_event": "2021-02-25",
+    "stories": [
+      {
+        "story": "January 6 Capitol attack and its aftermath",
+        "article": "January 6 United States Capitol attack",
+        "days_listed": 16,
+        "listed_on": [
+          "2021-01-07",
+          "2021-01-08",
+          "2021-01-09",
+          "2021-01-10",
+          "2021-01-11",
+          "2021-01-12",
+          "2021-01-13",
+          "2021-01-14",
+          "2021-01-15",
+          "2021-01-17",
+          "2021-01-18",
+          "2021-01-19",
+          "2021-01-22",
+          "2021-01-23",
+          "2021-01-25",
+          "2021-01-26"
+        ],
+        "search": "Capitol riot",
+        "risk": "overlaps the impeachment trial"
+      },
+      {
+        "story": "Georgia Senate election, Ossoff v. Perdue",
+        "article": "2020–21 United States Senate election in Georgia",
+        "days_listed": 6,
+        "listed_on": [
+          "2020-12-31",
+          "2021-01-05",
+          "2021-01-06",
+          "2021-01-07",
+          "2021-01-08",
+          "2021-01-20"
+        ],
+        "search": "Ossoff",
+        "risk": "his work as a senator"
+      },
+      {
+        "story": "Biden's transition and inauguration",
+        "article": "Presidential transition of Joe Biden",
+        "days_listed": 6,
+        "listed_on": [
+          "2021-01-07",
+          "2021-01-08",
+          "2021-01-11",
+          "2021-01-12",
+          "2021-01-15",
+          "2021-01-20"
+        ],
+        "search": "inauguration",
+        "risk": "past inaugurations, and use as a time marker"
+      }
+    ]
+  },
+  {
+    "date": "2021-05-13",
+    "kind": "ordinary",
+    "matched_event": "2021-02-25",
+    "stories": [
+      {
+        "story": "Police killing of Daunte Wright and protests",
+        "article": "Killing of Daunte Wright",
+        "days_listed": 3,
+        "listed_on": [
+          "2021-04-11",
+          "2021-04-12",
+          "2021-04-13"
+        ],
+        "search": "Daunte Wright",
+        "risk": ""
+      },
+      {
+        "story": "Boulder supermarket shooting",
+        "article": "2021 Boulder shooting",
+        "days_listed": 2,
+        "listed_on": [
+          "2021-03-22",
+          "2021-03-23"
+        ],
+        "search": "Boulder",
+        "risk": "the city in other news, and the everyday word for a rock"
+      },
+      {
+        "story": "Plot to kidnap Governor Whitmer",
+        "article": "Gretchen Whitmer kidnapping plot",
+        "days_listed": 2,
+        "listed_on": [
+          "2021-03-29",
+          "2021-04-14"
+        ],
+        "search": "Whitmer kidnapping",
+        "risk": "May miss wordings such as 'plot to kidnap Governor Whitmer'"
+      }
+    ]
+  },
+  {
+    "date": "2022-04-26",
+    "kind": "ordinary",
+    "matched_event": "2022-08-23",
+    "stories": [
+      {
+        "story": "January 6 Capitol attack prosecutions",
+        "article": "January 6 United States Capitol attack",
+        "days_listed": 2,
+        "listed_on": [
+          "2022-03-08",
+          "2022-03-23"
+        ],
+        "search": "January 6",
+        "risk": "may miss 'January 6th'; 'Capitol riot' is the alternative"
+      },
+      {
+        "story": "Shootings of homeless men in New York and Washington",
+        "article": "2022 Northeastern U.S. serial shooter",
+        "days_listed": 2,
+        "listed_on": [
+          "2022-03-14",
+          "2022-03-15"
+        ],
+        "search": "serial shooter",
+        "risk": "Other serial shooters"
+      },
+      {
+        "story": "Cain Velasquez charged with attempted murder",
+        "article": "Cain Velasquez",
+        "days_listed": 1,
+        "listed_on": [
+          "2022-03-01"
+        ],
+        "search": "Cain Velasquez",
+        "risk": "sports coverage"
+      }
+    ]
+  },
+  {
+    "date": "2022-06-28",
+    "kind": "ordinary",
+    "matched_event": "2022-08-23",
+    "stories": [
+      {
+        "story": "Oklahoma's abortion bans",
+        "article": "Abortion in Oklahoma",
+        "days_listed": 2,
+        "listed_on": [
+          "2022-05-03",
+          "2022-05-25"
+        ],
+        "search": "abortion in Oklahoma",
+        "risk": "may miss 'Oklahoma abortion ban'; few mentions likely"
+      },
+      {
+        "story": "Leak and ruling in the case overturning Roe v. Wade",
+        "article": "Dobbs v. Jackson Women's Health Organization",
+        "days_listed": 2,
+        "listed_on": [
+          "2022-05-03",
+          "2022-05-08"
+        ],
+        "search": "Roe",
+        "risk": "a surname and an everyday word"
+      },
+      {
+        "story": "Report on deaths at Native American boarding schools",
+        "article": "American Indian boarding schools",
+        "days_listed": 1,
+        "listed_on": [
+          "2022-05-11"
+        ],
+        "search": "Indian boarding schools",
+        "risk": "may miss 'Native American boarding schools'; Canada's schools"
+      }
+    ]
+  },
+  {
+    "date": "2022-08-23",
+    "kind": "event",
+    "matched_event": "2022-08-23",
+    "stories": [
+      {
+        "story": "Shooting of police officers in Allen, Floyd County, Kentucky",
+        "article": "2022 shooting of Kentucky police officers",
+        "days_listed": 2,
+        "listed_on": [
+          "2022-06-30",
+          "2022-07-01"
+        ],
+        "search": "Allen, Kentucky",
+        "risk": "May pick up coverage of the late-July 2022 eastern Kentucky floods, which also hit Floyd County"
+      },
+      {
+        "story": "Highland Park Independence Day parade shooting",
+        "article": "2022 Highland Park parade shooting",
+        "days_listed": 2,
+        "listed_on": [
+          "2022-07-04",
+          "2022-07-05"
+        ],
+        "search": "Highland Park",
+        "risk": "Other places called Highland Park (Texas, Michigan, Los Angeles)"
+      },
+      {
+        "story": "Bombing of the Georgia Guidestones",
+        "article": "Georgia Guidestones",
+        "days_listed": 1,
+        "listed_on": [
+          "2022-07-06"
+        ],
+        "search": "Guidestones",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2022-11-10",
+    "kind": "ordinary",
+    "matched_event": "2023-03-23",
+    "stories": [
+      {
+        "story": "Los Angeles City Council leaked-recording scandal",
+        "article": "2022 Los Angeles City Council scandal",
+        "days_listed": 2,
+        "listed_on": [
+          "2022-10-11",
+          "2022-10-12"
+        ],
+        "search": "Nury Martinez",
+        "risk": ""
+      },
+      {
+        "story": "New York attorney general's civil fraud lawsuit against Donald Trump and his company",
+        "article": "Letitia James",
+        "days_listed": 1,
+        "listed_on": [
+          "2022-09-21"
+        ],
+        "search": "Letitia James",
+        "risk": "Her November 2022 re-election and other cases from her office"
+      },
+      {
+        "story": "Mosquito Fire and the criminal investigation of PG&E's role",
+        "article": "Mosquito Fire",
+        "days_listed": 1,
+        "listed_on": [
+          "2022-09-26"
+        ],
+        "search": "Mosquito Fire",
+        "risk": "Mostly the fire itself rather than the investigation"
+      }
+    ]
+  },
+  {
+    "date": "2023-03-23",
+    "kind": "event",
+    "matched_event": "2023-03-23",
+    "stories": [
+      {
+        "story": "Killing of Tyre Nichols by Memphis police",
+        "article": "Killing of Tyre Nichols",
+        "days_listed": 1,
+        "listed_on": [
+          "2023-01-27"
+        ],
+        "search": "Tyre Nichols",
+        "risk": ""
+      },
+      {
+        "story": "Release of Majid Khan from Guantanamo Bay",
+        "article": "Majid Khan (detainee)",
+        "days_listed": 1,
+        "listed_on": [
+          "2023-02-02"
+        ],
+        "search": "Majid Khan",
+        "risk": "Other people of the same name; likely very little coverage"
+      },
+      {
+        "story": "Michigan State University shooting",
+        "article": "2023 Michigan State University shooting",
+        "days_listed": 1,
+        "listed_on": [
+          "2023-02-13"
+        ],
+        "search": "Michigan State shooting",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2023-07-13",
+    "kind": "ordinary",
+    "matched_event": "2023-03-23",
+    "stories": [
+      {
+        "story": "2024 Republican presidential primary",
+        "article": "2024 Republican Party presidential primaries",
+        "days_listed": 4,
+        "listed_on": [
+          "2023-05-24",
+          "2023-06-05",
+          "2023-06-07",
+          "2023-06-14"
+        ],
+        "search": "DeSantis",
+        "risk": "His work as Florida governor, including the Disney dispute"
+      },
+      {
+        "story": "Sentencing of Sayfullo Saipov for the 2017 New York truck attack",
+        "article": "2017 New York City truck attack",
+        "days_listed": 1,
+        "listed_on": [
+          "2023-05-18"
+        ],
+        "search": "Saipov",
+        "risk": ""
+      },
+      {
+        "story": "U-Haul crash at Lafayette Square near the White House",
+        "article": "2023 Lafayette Square U-Haul crash",
+        "days_listed": 1,
+        "listed_on": [
+          "2023-05-22"
+        ],
+        "search": "U-Haul crash",
+        "risk": "Other crashes involving U-Haul trucks"
+      }
+    ]
+  },
+  {
+    "date": "2024-11-16",
+    "kind": "ordinary",
+    "matched_event": "2025-03-15",
+    "stories": [
+      {
+        "story": "2024 presidential election",
+        "article": "2024 United States presidential election",
+        "days_listed": 3,
+        "listed_on": [
+          "2024-09-25",
+          "2024-10-01",
+          "2024-10-12"
+        ],
+        "search": "Trump",
+        "risk": "High: after the vote it also picks up his transition, appointments and court cases"
+      },
+      {
+        "story": "Birmingham, Alabama mass shooting",
+        "article": "2024 Birmingham, Alabama, shooting",
+        "days_listed": 1,
+        "listed_on": [
+          "2024-09-21"
+        ],
+        "search": "Birmingham shooting",
+        "risk": "Other shootings in Birmingham, Alabama, or Birmingham, England"
+      },
+      {
+        "story": "Conviction and sentencing of the 2021 Boulder supermarket gunman",
+        "article": "2021 Boulder shooting",
+        "days_listed": 1,
+        "listed_on": [
+          "2024-09-23"
+        ],
+        "search": "Boulder shooting",
+        "risk": "Any other shooting in Boulder"
+      }
+    ]
+  },
+  {
+    "date": "2025-03-15",
+    "kind": "event",
+    "matched_event": "2025-03-15",
+    "stories": [
+      {
+        "story": "Federal grant and funding pause",
+        "article": "2025 United States federal government grant pause",
+        "days_listed": 3,
+        "listed_on": [
+          "2025-01-27",
+          "2025-01-28",
+          "2025-01-29"
+        ],
+        "search": "federal funding freeze",
+        "risk": "Later freezes aimed at universities, foreign aid or single agencies"
+      },
+      {
+        "story": "TikTok ban",
+        "article": "Efforts to ban TikTok in the United States",
+        "days_listed": 2,
+        "listed_on": [
+          "2025-01-18",
+          "2025-01-20"
+        ],
+        "search": "TikTok ban",
+        "risk": "TikTok bans in other countries or on government devices"
+      },
+      {
+        "story": "Pardons of January 6 defendants",
+        "article": "Pardon of January 6 United States Capitol attack defendants",
+        "days_listed": 2,
+        "listed_on": [
+          "2025-01-20",
+          "2025-01-22"
+        ],
+        "search": "Capitol rioters",
+        "risk": "Other mentions of the January 6 attack"
+      }
+    ]
+  },
+  {
+    "date": "2025-05-24",
+    "kind": "ordinary",
+    "matched_event": "2025-03-15",
+    "stories": [
+      {
+        "story": "Deportation of Kilmar Abrego Garcia",
+        "article": "Deportation of Kilmar Abrego Garcia",
+        "days_listed": 2,
+        "listed_on": [
+          "2025-04-04",
+          "2025-04-17"
+        ],
+        "search": "Abrego Garcia",
+        "risk": ""
+      },
+      {
+        "story": "Protests at Tesla dealerships against Elon Musk",
+        "article": "Tesla Takedown",
+        "days_listed": 1,
+        "listed_on": [
+          "2025-03-29"
+        ],
+        "search": "Tesla Takedown",
+        "risk": ""
+      },
+      {
+        "story": "Cory Booker's record Senate speech",
+        "article": "Cory Booker's marathon speech",
+        "days_listed": 1,
+        "listed_on": [
+          "2025-04-01"
+        ],
+        "search": "marathon speech",
+        "risk": "Other long speeches"
+      }
+    ]
+  },
+  {
+    "date": "2025-11-01",
+    "kind": "ordinary",
+    "matched_event": "2026-01-03",
+    "stories": [
+      {
+        "story": "Killing of Charlie Kirk",
+        "article": "Assassination of Charlie Kirk",
+        "days_listed": 2,
+        "listed_on": [
+          "2025-09-10",
+          "2025-09-12"
+        ],
+        "search": "Charlie Kirk",
+        "risk": "Tributes and his organization's activities"
+      },
+      {
+        "story": "Operation Midway Blitz immigration crackdown in Illinois",
+        "article": "Deportation in the second Trump presidency",
+        "days_listed": 1,
+        "listed_on": [
+          "2025-09-08"
+        ],
+        "search": "Midway Blitz",
+        "risk": ""
+      },
+      {
+        "story": "E. Jean Carroll's defamation case against Trump",
+        "article": "E. Jean Carroll v. Donald J. Trump",
+        "days_listed": 1,
+        "listed_on": [
+          "2025-09-08"
+        ],
+        "search": "Jean Carroll",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-01-03",
+    "kind": "event",
+    "matched_event": "2026-01-03",
+    "stories": [
+      {
+        "story": "2025 federal government shutdown",
+        "article": "2025 United States federal government shutdown",
+        "days_listed": 2,
+        "listed_on": [
+          "2025-11-10",
+          "2025-11-12"
+        ],
+        "search": "longest government shutdown",
+        "risk": "Mentions of the 2018-2019 shutdown"
+      },
+      {
+        "story": "Texas redistricting",
+        "article": "2025 Texas redistricting",
+        "days_listed": 2,
+        "listed_on": [
+          "2025-11-18",
+          "2025-12-04"
+        ],
+        "search": "Texas redistricting",
+        "risk": ""
+      },
+      {
+        "story": "Release of the Epstein files",
+        "article": "Epstein Files Transparency Act",
+        "days_listed": 2,
+        "listed_on": [
+          "2025-11-19",
+          "2025-12-05"
+        ],
+        "search": "Epstein files",
+        "risk": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-05-09",
+    "kind": "ordinary",
+    "matched_event": "2026-01-03",
+    "stories": [
+      {
+        "story": "Joe Kent's resignation as counterterrorism chief",
+        "article": "Joe Kent",
+        "days_listed": 1,
+        "listed_on": [
+          "2026-03-17"
+        ],
+        "search": "Joe Kent",
+        "risk": "His later comments on the Iran war"
+      },
+      {
+        "story": "Civil verdict against Bill Cosby",
+        "article": "Bill Cosby sexual assault cases",
+        "days_listed": 1,
+        "listed_on": [
+          "2026-03-23"
+        ],
+        "search": "Cosby",
+        "risk": "Mentions of his television work"
+      },
+      {
+        "story": "Jury verdict against Meta and Google over social media addiction",
+        "article": "K.G.M. v. Meta et al.",
+        "days_listed": 1,
+        "listed_on": [
+          "2026-03-25"
+        ],
+        "search": "social media addiction trial",
+        "risk": "Other social media addiction trials against the same companies"
+      }
+    ]
+  }
+]

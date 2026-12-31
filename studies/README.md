@@ -1,8 +1,9 @@
 # Studies
 
 - [Epstein and Operation Epic Fury](epstein-epic-fury/): TV mentions before and after February 28, 2026
+- [Ten military events and 90 other stories](ten-military-events/): the plan, published before counting. No results yet
 
-## What every study includes
+## What every finished study includes
 
 | Item | Purpose |
 |---|---|

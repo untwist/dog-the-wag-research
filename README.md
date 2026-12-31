@@ -11,6 +11,7 @@ This repository holds the data, rules and calculations behind our work, so anyon
 | Study | Question | Status |
 |---|---|---|
 | [Epstein and Operation Epic Fury](studies/epstein-epic-fury/) | Did CNN, Fox News and MSNBC mention Epstein less often after the operation began? | Exploratory. No independent review yet |
+| [Ten military events and 90 other stories](studies/ten-military-events/) | Do other news stories fade faster when a military strike begins? | **Plan only.** Published before counting. No results yet |
 
 ## Start here
 
@@ -46,8 +47,7 @@ python3 -m unittest discover -s tests
 
 These are goals, not promises:
 
-- **Comparison cases.** Other events and ordinary dates, measured the same way, to learn whether a drop is unusual. We aim to publish those rules here before we search.
-- **News articles,** alongside TV.
+- **Results for the [ten military events](studies/ten-military-events/),** on TV and in online articles.
 - **A free public dashboard** for exploring every study.
 
 ## How AI is used
