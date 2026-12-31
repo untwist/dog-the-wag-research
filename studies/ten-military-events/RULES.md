@@ -103,9 +103,10 @@ For each story, check 24 excerpts: four from each period on each channel, or all
 - **What the checker isn't told.** The period, date and channel. On-screen text may still give some of this away.
 - **The verdict.** Right if the words and the screen together show it is about the story. Wrong if they show it is about something else. Unclear if they don't settle it. The headline doesn't decide alone, because a host can mention one story while the banner shows another.
 - **No on-screen text.** Judge the spoken words alone, and report how often that happened.
+- **If the verdict is unclear.** Look once at what else was said on that channel within 20 seconds before or after, then judge again by the same standard. Find those words by searching for common ones, such as "the" and "you", never for the story's phrase. If they don't settle it, or none come back, it stays unclear. A verdict of right or wrong is never reopened.
 - **The limit.** If more than 10% are wrong or unclear, withhold that story on every channel.
 
-On-screen text never counts as a mention. A story that no channel can measure isn't checked. AI does the checking. We publish how many were right, wrong and unclear, but not the text itself.
+On-screen text never counts as a mention. A story that no channel can measure isn't checked. AI does the checking. We publish how many were right, wrong and unclear, before and after looking at nearby words, but not the text itself. We also name any story that passed only because of the nearby words.
 
 ## The result
 
@@ -216,9 +217,18 @@ Other limits:
 | December 31 | Calculator built, and extra results added | Article totals for some dates |
 | December 31 | **Holiday fix for articles** | How many articles there were each day, and that the change would bring articles back |
 | December 31 | On-screen text added to the check of TV excerpts | How it worked on 12 excerpts from the first study |
+| December 31, after these rules were published | **Nearby words added for unclear TV excerpts** | How it worked on 12 practice excerpts, none about the 90 stories |
 
 **Why the story rules changed.** The first rules allowed only names from an article's title, never places or everyday words. That left out major stories such as the Parkland school shooting and the 2025 government shutdown. They also let three rivals in one election fill all three places for one date. The [first list](data/stories_first_list.json) is here so you can compare.
 
 The new rules leave more to judgment. That is why we locked the phrases, list the risky ones and check a sample of mentions.
+
+**Why nearby words were added.** An excerpt is only about nine words long, and an unclear one counts against its story. So a story could be withheld because the excerpts were too short, not because the phrase was wrong.
+
+We tried this on 12 practice excerpts, six of them unclear. The nearby words settled two of the six. The search tool returns only scraps of what was said, and for one of the 12 it returned nothing.
+
+This change can only help a story pass, never make one fail that would have passed. That is why we will name any story it saves. The 10% limit stays the same.
+
+The practice excerpts came from 252 mentions of six words: "Dallas", "Harvey", "Jackson", "Orlando", "Paris" and "Sandy". To draw them, we counted those words over four weeks each. None is a phrase in this study.
 
 We will add any later change here, with its date and what we knew when we made it.

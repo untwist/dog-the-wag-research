@@ -1,6 +1,6 @@
 # Do other news stories fade faster when a military strike begins?
 
-**Status: plan only. There are no results yet.** This page and the [rules](RULES.md) were published before we counted a single mention of any story in the study.
+**Status: plan only. There are no results yet.** This page and the [rules](RULES.md) were published before we counted a single mention of any story in the study. We have changed the rules once since then, also before counting: [how we check unclear excerpts](RULES.md#changes-so-far).
 
 ## The question
 
